@@ -26,7 +26,16 @@
       "SemanticIndex": 0,
       "Format": "Float3",
       "InputSlot": 1,
-      "AlignedByteOffset": 12,
+      "AlignedByteOffset": 0,
+      "InputClassification": "PerVertex",
+      "InstanceDataStepRate": 0
+    },
+    {
+      "SemanticName": "TEXCOORD",
+      "SemanticIndex": 0,
+      "Format": "Float2",
+      "InputSlot": 2,
+      "AlignedByteOffset": 0,
       "InputClassification": "PerVertex",
       "InstanceDataStepRate": 0
     }
