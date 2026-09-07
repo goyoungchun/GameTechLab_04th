@@ -1,249 +1,2043 @@
 {
-    "Assets": [],
+    "Assets": [
+        {
+            "Guid": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB",
+            "TypeName": "UPipeline",
+            "AssetName": "BasePipeline",
+            "AssetMetaDataPath": "./Content/Metadata/BasePipeline.meta"
+        },
+        {
+            "Guid": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34",
+            "TypeName": "UPipeline",
+            "AssetName": "AlternatePipeline",
+            "AssetMetaDataPath": "./Content/Metadata/AlternatePipeline.meta"
+        },
+        {
+            "Guid": "F104F419-446F-3266-E23B-02A93B7531EA",
+            "TypeName": "UMesh",
+            "AssetName": "SphereMesh",
+            "AssetMetaDataPath": "./Content/Metadata/SphereMesh.meta"
+        },
+        {
+            "Guid": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+            "TypeName": "UColorMaterial",
+            "AssetName": "RedMaterial",
+            "AssetMetaDataPath": "./Content/Metadata/RedMaterial.meta"
+        }
+    ],
     "Actors": [
         {
-            "Guid": "C4E8C167-4A4E-4D1D-4888-D7A86CEA8B38",
-            "TypeName": "UObject"
+            "Guid": "3FD3C35D-4B35-66F7-632C-30B7CB3ADB6B",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "3AB2A321-4904-9ADF-6DC2-388E720377D8",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Rotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "FOV": 1.0471999645233154,
+                    "AspectRatio": 1.7777777910232544,
+                    "NearPlane": 0.10000000149011612,
+                    "FarPlane": 1000.0
+                }
+            ],
+            "GuidRootComponent": "3AB2A321-4904-9ADF-6DC2-388E720377D8"
         },
         {
-            "Guid": "AC981BCA-4D8F-EEE1-5E93-B28EC040E89F",
-            "TypeName": "UObject"
+            "Guid": "4CB530E2-4028-7D0E-9E18-929FEAEAF687",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "1DF612AB-482F-C453-93EE-54ADA994FCF2",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.894258499145508,
+                            2.123408555984497,
+                            6.918142318725586
+                        ],
+                        "Rotation": [
+                            -0.11360745131969452,
+                            0.19497478008270264,
+                            0.05907093733549118
+                        ],
+                        "Scale": [
+                            0.7023109793663025,
+                            0.7023109793663025,
+                            0.7023109793663025
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "1DF612AB-482F-C453-93EE-54ADA994FCF2"
         },
         {
-            "Guid": "6FF34C65-4E39-F8E4-E8B7-C487342AE4BD",
-            "TypeName": "UObject"
+            "Guid": "F875FC25-4D45-DAF1-A4A7-6CA1B37D77B2",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "31B64AC1-4C4F-0381-9BF3-D5AE792C7721",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.134050130844116,
+                            2.0400161743164063,
+                            5.96555757522583
+                        ],
+                        "Rotation": [
+                            0.18057575821876526,
+                            0.12463337182998657,
+                            0.01898152194917202
+                        ],
+                        "Scale": [
+                            1.087047815322876,
+                            1.087047815322876,
+                            1.087047815322876
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "31B64AC1-4C4F-0381-9BF3-D5AE792C7721"
         },
         {
-            "Guid": "C19AAC06-4B29-FB2A-52B8-80ADC147406D",
-            "TypeName": "UObject"
+            "Guid": "276F13FB-4BFA-AF66-F892-FABF3F3DAF71",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "8413F6BF-4168-39AF-7C4C-B4A12A30AACE",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.198843002319336,
+                            2.1678366661071777,
+                            8.827808380126953
+                        ],
+                        "Rotation": [
+                            0.11559730768203735,
+                            -0.24998533725738525,
+                            -0.17538495361804962
+                        ],
+                        "Scale": [
+                            1.16759192943573,
+                            1.16759192943573,
+                            1.16759192943573
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "8413F6BF-4168-39AF-7C4C-B4A12A30AACE"
         },
         {
-            "Guid": "7B8F2193-4312-09BC-80C7-F1A9C54D59BF",
-            "TypeName": "UObject"
+            "Guid": "02CF66AE-42DE-E865-0DAB-71A03E5B0CF8",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "6FBBF266-4132-7F93-B72E-958C66F24B8C",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.5030876398086548,
+                            2.076754331588745,
+                            7.843040943145752
+                        ],
+                        "Rotation": [
+                            -0.0007332712411880493,
+                            0.11726221442222595,
+                            -0.18100664019584656
+                        ],
+                        "Scale": [
+                            1.2509938478469849,
+                            1.2509938478469849,
+                            1.2509938478469849
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "6FBBF266-4132-7F93-B72E-958C66F24B8C"
         },
         {
-            "Guid": "FF8641D7-49AA-322C-7588-7FAC0209FC48",
-            "TypeName": "UObject"
+            "Guid": "6852E5E2-4C8C-2CA5-C251-6FA9248D173A",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "7EFF0FC9-4654-BFEF-A7BC-0FB620277D4C",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.6219758987426758,
+                            2.2474777698516846,
+                            6.342988967895508
+                        ],
+                        "Rotation": [
+                            -0.008027985692024231,
+                            -0.10383765399456024,
+                            -0.022278280928730965
+                        ],
+                        "Scale": [
+                            1.2991636991500854,
+                            1.2991636991500854,
+                            1.2991636991500854
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "7EFF0FC9-4654-BFEF-A7BC-0FB620277D4C"
         },
         {
-            "Guid": "7883232B-495C-0CD0-F211-0D8768C75C35",
-            "TypeName": "UObject"
+            "Guid": "66C9A1DF-4158-6AF6-7037-13AABC31E2FA",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "A6B9969C-40AA-5E07-73BD-ADB1CA901EDB",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.586255669593811,
+                            2.084259271621704,
+                            6.429854393005371
+                        ],
+                        "Rotation": [
+                            0.20838317275047302,
+                            0.13075223565101624,
+                            -0.45092642307281494
+                        ],
+                        "Scale": [
+                            0.9929414987564087,
+                            0.9929414987564087,
+                            0.9929414987564087
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "A6B9969C-40AA-5E07-73BD-ADB1CA901EDB"
         },
         {
-            "Guid": "BE8744E6-490A-4CE9-AD14-F49C77828147",
-            "TypeName": "UObject"
+            "Guid": "D3A24E5D-4E36-17FD-8F0E-23B79E8B1CF3",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "AFC858DE-450B-2AED-FA4B-A3A6C8ECB480",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.3995816707611084,
+                            2.0358757972717285,
+                            6.415975093841553
+                        ],
+                        "Rotation": [
+                            -0.2043658196926117,
+                            -0.016486451029777527,
+                            -0.16778364777565002
+                        ],
+                        "Scale": [
+                            0.9330934286117554,
+                            0.9330934286117554,
+                            0.9330934286117554
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "AFC858DE-450B-2AED-FA4B-A3A6C8ECB480"
         },
         {
-            "Guid": "14CFDF7E-4E31-61C8-FB46-43A795D1A554",
-            "TypeName": "UObject"
+            "Guid": "C94D5FC9-4F4F-5E81-46E6-E5AD551F501F",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "A2B386F5-4E1C-1DA8-97B0-0D84DC6401CE",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.2536275386810303,
+                            2.1323022842407227,
+                            7.263152599334717
+                        ],
+                        "Rotation": [
+                            -0.015475615859031677,
+                            -0.22833627462387085,
+                            -0.3412056565284729
+                        ],
+                        "Scale": [
+                            1.0187270641326904,
+                            1.0187270641326904,
+                            1.0187270641326904
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "A2B386F5-4E1C-1DA8-97B0-0D84DC6401CE"
         },
         {
-            "Guid": "5DFBFD64-429D-5C17-84F8-49B42BABD011",
-            "TypeName": "UObject"
+            "Guid": "62BB6537-40D1-65B8-D087-9D9FCCCF2F6F",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "5CD7C16A-4026-6357-B248-5FA089579565",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.0878708362579346,
+                            2.1930389404296875,
+                            7.198341369628906
+                        ],
+                        "Rotation": [
+                            -0.0881793349981308,
+                            -0.02827046811580658,
+                            0.18178340792655945
+                        ],
+                        "Scale": [
+                            1.220639944076538,
+                            1.220639944076538,
+                            1.220639944076538
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "5CD7C16A-4026-6357-B248-5FA089579565"
         },
         {
-            "Guid": "DFAA5C2C-4AB2-085E-23D5-41BDD6E95E42",
-            "TypeName": "UObject"
+            "Guid": "70CA4A2F-4C0B-D002-9752-AE83B86F4CFF",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "6285687F-45AA-4E35-B27B-C1A5DF0C5246",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            4.011849880218506,
+                            2.1974356174468994,
+                            8.510059356689453
+                        ],
+                        "Rotation": [
+                            0.0837911069393158,
+                            -0.09060834348201752,
+                            -0.15014876425266266
+                        ],
+                        "Scale": [
+                            1.2834758758544922,
+                            1.2834758758544922,
+                            1.2834758758544922
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "6285687F-45AA-4E35-B27B-C1A5DF0C5246"
         },
         {
-            "Guid": "050EA3F0-41D1-E263-4565-5FAD808516B9",
-            "TypeName": "UObject"
+            "Guid": "20ABE328-42AA-8D9E-1287-45A04727AE40",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "7F3F4DDB-4A9A-F022-EBFD-0A8C1DA7A59E",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.9342262744903564,
+                            1.3949581384658813,
+                            8.634048461914063
+                        ],
+                        "Rotation": [
+                            0.13977950811386108,
+                            -0.10829921066761017,
+                            -0.41764965653419495
+                        ],
+                        "Scale": [
+                            0.9054081439971924,
+                            0.9054081439971924,
+                            0.9054081439971924
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "7F3F4DDB-4A9A-F022-EBFD-0A8C1DA7A59E"
         },
         {
-            "Guid": "FC8FB578-4E99-82A8-6A1F-03AAB3D80F07",
-            "TypeName": "UObject"
+            "Guid": "5DCA7E78-4D40-6A1E-1024-B5AF7ACF4907",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "20478156-47FD-8751-6FEB-8A93F1B123E5",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.266108751296997,
+                            1.3702069520950317,
+                            7.533332347869873
+                        ],
+                        "Rotation": [
+                            0.01150447130203247,
+                            0.03235441446304321,
+                            -0.3622737228870392
+                        ],
+                        "Scale": [
+                            0.6815323829650879,
+                            0.6815323829650879,
+                            0.6815323829650879
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "20478156-47FD-8751-6FEB-8A93F1B123E5"
         },
         {
-            "Guid": "5FD75EFB-4060-5942-9E21-C4B21DA3FD15",
-            "TypeName": "UObject"
+            "Guid": "CCE9891E-4E49-8344-825A-DF910E959838",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "63C0D9B8-4D26-FC3F-6EDC-C696669EE0AA",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.1855642795562744,
+                            1.3730725049972534,
+                            8.186707496643066
+                        ],
+                        "Rotation": [
+                            0.07100015878677368,
+                            0.10690712928771973,
+                            -0.6414386034011841
+                        ],
+                        "Scale": [
+                            0.8404859304428101,
+                            0.8404859304428101,
+                            0.8404859304428101
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "63C0D9B8-4D26-FC3F-6EDC-C696669EE0AA"
         },
         {
-            "Guid": "0007075E-4BFF-C068-199E-CD84B1DE88B0",
-            "TypeName": "UObject"
+            "Guid": "2A282FB2-4A41-62F6-D7AD-9C87354AD50D",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "879F0CF4-41D6-384F-D5B2-11BD76A42841",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.3118600845336914,
+                            1.228846549987793,
+                            6.166362285614014
+                        ],
+                        "Rotation": [
+                            -0.027654752135276794,
+                            0.09930431842803955,
+                            0.3144327402114868
+                        ],
+                        "Scale": [
+                            1.2466627359390259,
+                            1.2466627359390259,
+                            1.2466627359390259
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "879F0CF4-41D6-384F-D5B2-11BD76A42841"
         },
         {
-            "Guid": "265977DF-4EEF-525D-E3C0-EAB0476C9C94",
-            "TypeName": "UObject"
+            "Guid": "5B0F03C2-4575-D62D-9EE4-7A9A391B3FD5",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "9B83E475-4D0C-F0D3-F4EF-E5A98B1932AF",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.4906158745288849,
+                            1.1633764505386353,
+                            4.805082321166992
+                        ],
+                        "Rotation": [
+                            -0.2225600779056549,
+                            -0.07166831195354462,
+                            0.1891014128923416
+                        ],
+                        "Scale": [
+                            1.047367811203003,
+                            1.047367811203003,
+                            1.047367811203003
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "9B83E475-4D0C-F0D3-F4EF-E5A98B1932AF"
         },
         {
-            "Guid": "6918221E-4EE8-635B-536C-C99C763F6AA2",
-            "TypeName": "UObject"
+            "Guid": "CC72A07C-4E85-A8E9-F57F-979B38D40E00",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "B13C5A72-4A25-49AB-94B4-208A4A64AC11",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.2843455672264099,
+                            1.3552303314208984,
+                            4.780460834503174
+                        ],
+                        "Rotation": [
+                            0.00846177339553833,
+                            0.10497656464576721,
+                            0.07259922474622726
+                        ],
+                        "Scale": [
+                            0.7491945028305054,
+                            0.7491945028305054,
+                            0.7491945028305054
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "B13C5A72-4A25-49AB-94B4-208A4A64AC11"
         },
         {
-            "Guid": "9E7C1E08-44C2-29CB-789E-8D8FAF152E41",
-            "TypeName": "UObject"
+            "Guid": "8451B98F-43B3-62CE-EC14-CD8CB62D0060",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "EC4810E6-45C6-B9F1-2B47-9D8538D35A8A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.390871286392212,
+                            1.286431908607483,
+                            5.890524864196777
+                        ],
+                        "Rotation": [
+                            0.15394246578216553,
+                            -0.21410337090492249,
+                            0.020694738253951073
+                        ],
+                        "Scale": [
+                            1.0851904153823853,
+                            1.0851904153823853,
+                            1.0851904153823853
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "EC4810E6-45C6-B9F1-2B47-9D8538D35A8A"
         },
         {
-            "Guid": "6F8A7844-49C2-F4A0-7799-FCA3EAB26B85",
-            "TypeName": "UObject"
+            "Guid": "5F255F7F-4731-7D12-6F5F-7F9ED0C41782",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "9C43BB5D-41C4-F8E3-AE0F-BD9E2F98D000",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.301548957824707,
+                            1.375133752822876,
+                            8.463382720947266
+                        ],
+                        "Rotation": [
+                            -0.13760173320770264,
+                            0.10168209671974182,
+                            -0.2915114164352417
+                        ],
+                        "Scale": [
+                            0.7992748022079468,
+                            0.7992748022079468,
+                            0.7992748022079468
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "9C43BB5D-41C4-F8E3-AE0F-BD9E2F98D000"
         },
         {
-            "Guid": "8557413E-4978-E3A7-7620-599A5540B999",
-            "TypeName": "UObject"
+            "Guid": "46271593-4868-15AD-1C39-D1BEC57B9DC2",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "6120CF83-43C9-C291-B24E-7D939407F7A1",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.145718812942505,
+                            1.352482795715332,
+                            5.920008659362793
+                        ],
+                        "Rotation": [
+                            -0.18120890855789185,
+                            0.18661600351333618,
+                            0.6312707662582397
+                        ],
+                        "Scale": [
+                            0.8580265641212463,
+                            0.8580265641212463,
+                            0.8580265641212463
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "6120CF83-43C9-C291-B24E-7D939407F7A1"
         },
         {
-            "Guid": "A3536CD5-4EB1-2153-193A-EF80231609D3",
-            "TypeName": "UObject"
+            "Guid": "EDB633FB-4DF5-31E0-B28B-32A6030D769D",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "60AA8E5B-4312-BF18-5229-8DA70665CC6A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.961817502975464,
+                            1.1854461431503296,
+                            4.524806499481201
+                        ],
+                        "Rotation": [
+                            -0.22060626745224,
+                            -0.19856864213943481,
+                            0.23871448636054993
+                        ],
+                        "Scale": [
+                            0.885995626449585,
+                            0.885995626449585,
+                            0.885995626449585
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "60AA8E5B-4312-BF18-5229-8DA70665CC6A"
         },
         {
-            "Guid": "9329C4F7-49EB-C374-4A9E-6D81A8B7A53B",
-            "TypeName": "UObject"
+            "Guid": "3A97DA8F-4885-4702-9FAD-25AD6BE2B700",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "B4A1F048-4EF7-EFFA-F237-4D8A6F3B5DCF",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.9880154132843018,
+                            0.3183378577232361,
+                            8.13453197479248
+                        ],
+                        "Rotation": [
+                            -0.07336808741092682,
+                            0.0807809829711914,
+                            -0.021306529641151428
+                        ],
+                        "Scale": [
+                            1.2388825416564941,
+                            1.2388825416564941,
+                            1.2388825416564941
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "B4A1F048-4EF7-EFFA-F237-4D8A6F3B5DCF"
         },
         {
-            "Guid": "27245F6A-4545-AE58-0D1E-1C89AFBF2A7C",
-            "TypeName": "UObject"
+            "Guid": "44E2CB3A-4D12-CF78-48B4-7098D078F71C",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "EF22B8CB-4001-7DD2-A2F7-A090A98EE605",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.1306755542755127,
+                            0.35414108633995056,
+                            6.621503829956055
+                        ],
+                        "Rotation": [
+                            -0.21012088656425476,
+                            0.03926721215248108,
+                            0.36890387535095215
+                        ],
+                        "Scale": [
+                            0.967932939529419,
+                            0.967932939529419,
+                            0.967932939529419
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "EF22B8CB-4001-7DD2-A2F7-A090A98EE605"
         },
         {
-            "Guid": "C74287FC-420F-F2ED-B930-2DB669BAC2BD",
-            "TypeName": "UObject"
+            "Guid": "6EDDA344-42D4-D4D7-ADFD-00AD54E793D4",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "32CD50C3-4DAD-04C2-431E-C0A86F8E24D5",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.358088731765747,
+                            0.4290982186794281,
+                            6.821972370147705
+                        ],
+                        "Rotation": [
+                            -0.09254248440265656,
+                            -0.12413625419139862,
+                            0.2087448239326477
+                        ],
+                        "Scale": [
+                            0.8330020904541016,
+                            0.8330020904541016,
+                            0.8330020904541016
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "32CD50C3-4DAD-04C2-431E-C0A86F8E24D5"
         },
         {
-            "Guid": "A7AD2A23-4DCF-FE55-A9C9-26ACA5314C48",
-            "TypeName": "UObject"
+            "Guid": "0AC9A11B-4322-8D62-17FD-D681C3218B3F",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "981C5997-43FC-3730-7595-E590AE3B8547",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.4811378717422485,
+                            0.48975998163223267,
+                            5.322775363922119
+                        ],
+                        "Rotation": [
+                            -0.18529120087623596,
+                            0.2196148931980133,
+                            0.5873550772666931
+                        ],
+                        "Scale": [
+                            0.7205215692520142,
+                            0.7205215692520142,
+                            0.7205215692520142
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "981C5997-43FC-3730-7595-E590AE3B8547"
         },
         {
-            "Guid": "41B87950-402C-23DF-ADD0-9DA440B29078",
-            "TypeName": "UObject"
+            "Guid": "424F7088-4616-9F08-566B-F2BCE8C01F7F",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "83E7964A-464B-D197-BD11-34B9F595699D",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.5457273721694946,
+                            0.3142964839935303,
+                            6.473660469055176
+                        ],
+                        "Rotation": [
+                            0.06217658519744873,
+                            -0.06589840352535248,
+                            0.022107696160674095
+                        ],
+                        "Scale": [
+                            1.0942412614822388,
+                            1.0942412614822388,
+                            1.0942412614822388
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "83E7964A-464B-D197-BD11-34B9F595699D"
         },
         {
-            "Guid": "4325E69D-4551-C6D1-7381-BD8AA883E63B",
-            "TypeName": "UObject"
+            "Guid": "9A19B38B-44AB-D719-3B53-8B85635CCB7E",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "F65BFB53-4C2E-4BFE-0E1E-EB9299150C43",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.5219385623931885,
+                            0.4420734643936157,
+                            5.057765483856201
+                        ],
+                        "Rotation": [
+                            -0.08065639436244965,
+                            -0.15277740359306335,
+                            -0.08549836277961731
+                        ],
+                        "Scale": [
+                            0.744723916053772,
+                            0.744723916053772,
+                            0.744723916053772
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "F65BFB53-4C2E-4BFE-0E1E-EB9299150C43"
         },
         {
-            "Guid": "3D18A294-4C1E-9A4F-E9B1-6DA4841A8005",
-            "TypeName": "UObject"
+            "Guid": "D7A56A6C-42AB-B45D-1F5B-AC9B0F11297A",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "CB20523E-4CFE-D7E4-4DAB-F3A3E10A2F53",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.4493364095687866,
+                            0.3324702978134155,
+                            7.384223461151123
+                        ],
+                        "Rotation": [
+                            0.09268522262573242,
+                            -0.09945334494113922,
+                            0.42718392610549927
+                        ],
+                        "Scale": [
+                            1.2292308807373047,
+                            1.2292308807373047,
+                            1.2292308807373047
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "CB20523E-4CFE-D7E4-4DAB-F3A3E10A2F53"
         },
         {
-            "Guid": "103C9E64-4248-11E8-EA4B-498B320DE28C",
-            "TypeName": "UObject"
+            "Guid": "8E9A703F-48C2-0635-8F3B-A98B4F8597DF",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "3AAE0FC2-4AEF-8753-D428-4FBD35BB9394",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.2152609825134277,
+                            0.533758282661438,
+                            7.338476181030273
+                        ],
+                        "Rotation": [
+                            -0.05334453284740448,
+                            0.17640706896781921,
+                            0.4197125732898712
+                        ],
+                        "Scale": [
+                            1.182266354560852,
+                            1.182266354560852,
+                            1.182266354560852
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "3AAE0FC2-4AEF-8753-D428-4FBD35BB9394"
         },
         {
-            "Guid": "41E6C284-4AD3-3342-F74A-548BECBDECFF",
-            "TypeName": "UObject"
+            "Guid": "D219290B-4ED3-20EA-214E-BC8C126E20DA",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "8BF8B707-437B-9D5E-7ADC-B5BC46A994CC",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.2888169288635254,
+                            0.41725853085517883,
+                            5.321237564086914
+                        ],
+                        "Rotation": [
+                            0.07449445128440857,
+                            -0.15244394540786743,
+                            -0.33963942527770996
+                        ],
+                        "Scale": [
+                            0.7449144721031189,
+                            0.7449144721031189,
+                            0.7449144721031189
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "8BF8B707-437B-9D5E-7ADC-B5BC46A994CC"
         },
         {
-            "Guid": "3C138830-4664-D5CD-636E-E3870CADAC89",
-            "TypeName": "UObject"
+            "Guid": "AAD9B481-4DC6-D875-9DA2-76942ED8E652",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "90441E9A-4D3E-A26A-D95A-83BADABECEB2",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            4.0649495124816895,
+                            0.41236913204193115,
+                            5.37342643737793
+                        ],
+                        "Rotation": [
+                            0.1519923210144043,
+                            -0.033405616879463196,
+                            0.28581035137176514
+                        ],
+                        "Scale": [
+                            0.6898079514503479,
+                            0.6898079514503479,
+                            0.6898079514503479
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "90441E9A-4D3E-A26A-D95A-83BADABECEB2"
         },
         {
-            "Guid": "D04ED0A2-4298-D851-308E-A59AA7903B9E",
-            "TypeName": "UObject"
+            "Guid": "046CDC3D-47D9-00C0-981A-98970088635E",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "2C998F7B-43C4-7FA6-E980-48BF9328B7B2",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -4.00438117980957,
+                            -0.4791469871997833,
+                            5.215781211853027
+                        ],
+                        "Rotation": [
+                            -0.16172489523887634,
+                            -0.054524436593055725,
+                            0.6252971887588501
+                        ],
+                        "Scale": [
+                            0.6736488938331604,
+                            0.6736488938331604,
+                            0.6736488938331604
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "2C998F7B-43C4-7FA6-E980-48BF9328B7B2"
         },
         {
-            "Guid": "BBD7D2CA-4E1A-30D7-2AD1-649F9781CC41",
-            "TypeName": "UObject"
+            "Guid": "ABCE1B4E-4DF4-B499-4B9B-5790AC1AC001",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "E189DC5E-4BAF-15DD-5D34-279DE851625D",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.1945528984069824,
+                            -0.45421645045280457,
+                            7.405869483947754
+                        ],
+                        "Rotation": [
+                            -0.04200004041194916,
+                            -0.06937135756015778,
+                            0.16154296696186066
+                        ],
+                        "Scale": [
+                            0.736851692199707,
+                            0.736851692199707,
+                            0.736851692199707
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "E189DC5E-4BAF-15DD-5D34-279DE851625D"
         },
         {
-            "Guid": "A142C143-46DD-7FF9-CBE2-FEA37B59F317",
-            "TypeName": "UObject"
+            "Guid": "5D6D3192-4406-0339-1C85-E1B2ED0D36BC",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "7253E3EC-481A-84C4-DA58-85A98C20AD7A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.3416271209716797,
+                            -0.4668821692466736,
+                            5.669951915740967
+                        ],
+                        "Rotation": [
+                            0.04497969150543213,
+                            0.07854390144348145,
+                            0.6033695936203003
+                        ],
+                        "Scale": [
+                            0.6812634468078613,
+                            0.6812634468078613,
+                            0.6812634468078613
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "7253E3EC-481A-84C4-DA58-85A98C20AD7A"
         },
         {
-            "Guid": "B69FD6E9-4504-7A12-1A2C-5996FDA06529",
-            "TypeName": "UObject"
+            "Guid": "FDE392E3-47DC-2B0E-7991-FFB5F6BA2A84",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "C3A39F41-48E1-7E4B-A560-2EBB2F2F4AE8",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.5119309425354004,
+                            -0.40557897090911865,
+                            4.512945652008057
+                        ],
+                        "Rotation": [
+                            -0.2215787172317505,
+                            -0.0860285609960556,
+                            -0.6086106300354004
+                        ],
+                        "Scale": [
+                            0.7353696823120117,
+                            0.7353696823120117,
+                            0.7353696823120117
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "C3A39F41-48E1-7E4B-A560-2EBB2F2F4AE8"
         },
         {
-            "Guid": "03F48D99-4CB2-D4CD-02E9-0E8E9B946109",
-            "TypeName": "UObject"
+            "Guid": "AB447111-4833-6C38-1F8F-E19D7EDB497D",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "B55D8F70-416B-6CB4-A3C5-ECA18FFC951A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.5030526518821716,
+                            -0.44337528944015503,
+                            7.380982398986816
+                        ],
+                        "Rotation": [
+                            0.2083469033241272,
+                            0.15053364634513855,
+                            -0.6028786301612854
+                        ],
+                        "Scale": [
+                            0.7180139422416687,
+                            0.7180139422416687,
+                            0.7180139422416687
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "B55D8F70-416B-6CB4-A3C5-ECA18FFC951A"
         },
         {
-            "Guid": "6E345817-4C49-7BFC-F189-E09363AEFD15",
-            "TypeName": "UObject"
+            "Guid": "2827BF84-447D-04CA-50B6-17930C7F4479",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "65111E05-4127-C904-05D1-7F907B95AA8C",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.6117473840713501,
+                            -0.4803004264831543,
+                            8.087238311767578
+                        ],
+                        "Rotation": [
+                            0.16678950190544128,
+                            0.09253481030464172,
+                            -0.048251911997795105
+                        ],
+                        "Scale": [
+                            1.2394466400146484,
+                            1.2394466400146484,
+                            1.2394466400146484
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "65111E05-4127-C904-05D1-7F907B95AA8C"
         },
         {
-            "Guid": "CD6C6F2B-4CB6-A3A2-D2F3-F5BBC0036496",
-            "TypeName": "UObject"
+            "Guid": "5E87EA98-4302-E8AD-5092-498451D825D9",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "F26A8BCB-4BA8-1836-1D5D-32881521E07E",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.2683025598526,
+                            -0.4211280643939972,
+                            7.654275894165039
+                        ],
+                        "Rotation": [
+                            0.11734449863433838,
+                            -0.05096690356731415,
+                            0.41895249485969543
+                        ],
+                        "Scale": [
+                            0.6875083446502686,
+                            0.6875083446502686,
+                            0.6875083446502686
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "F26A8BCB-4BA8-1836-1D5D-32881521E07E"
         },
         {
-            "Guid": "2E3F4DBE-4479-E145-3FB5-7583C6EDA9FA",
-            "TypeName": "UObject"
+            "Guid": "6C468850-42B9-BFD7-17C2-13ABC72FF41C",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "04F117B3-41DC-5249-7B58-ABA4A718093E",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.1726746559143066,
+                            -0.40119725465774536,
+                            7.670406818389893
+                        ],
+                        "Rotation": [
+                            -0.1242692619562149,
+                            -0.006699815392494202,
+                            0.6176196336746216
+                        ],
+                        "Scale": [
+                            0.7830334305763245,
+                            0.7830334305763245,
+                            0.7830334305763245
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "04F117B3-41DC-5249-7B58-ABA4A718093E"
         },
         {
-            "Guid": "EA3DBA53-4484-A753-1451-3293DC4A4A1B",
-            "TypeName": "UObject"
+            "Guid": "36934126-41CE-319C-EF46-99AE4201F5EB",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "8422BF15-4090-8403-F819-F6B453F3B98B",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.030691623687744,
+                            -0.3804553151130676,
+                            7.664359092712402
+                        ],
+                        "Rotation": [
+                            0.08870694041252136,
+                            -0.045994505286216736,
+                            0.3552527129650116
+                        ],
+                        "Scale": [
+                            1.0180363655090332,
+                            1.0180363655090332,
+                            1.0180363655090332
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "8422BF15-4090-8403-F819-F6B453F3B98B"
         },
         {
-            "Guid": "A25D3247-4DD5-CDE4-0011-A88BB48BD5A9",
-            "TypeName": "UObject"
+            "Guid": "EBBD0151-4CD1-7FCB-58C4-179405919FDB",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "F42FEDCB-4A02-1CEE-8F4F-9DB4E0B0FD9A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.886484384536743,
+                            -0.362652063369751,
+                            7.7076334953308105
+                        ],
+                        "Rotation": [
+                            0.06744581460952759,
+                            0.1842421591281891,
+                            -0.05349128320813179
+                        ],
+                        "Scale": [
+                            0.8524603843688965,
+                            0.8524603843688965,
+                            0.8524603843688965
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "F42FEDCB-4A02-1CEE-8F4F-9DB4E0B0FD9A"
         },
         {
-            "Guid": "39913104-49DC-3EAE-4D60-0CAF8BAC7D7F",
-            "TypeName": "UObject"
+            "Guid": "517C4A4A-4066-B2FD-CD5A-EE9B8EFC2F89",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "3B98F942-44A6-46CD-1601-B78FFE996A5C",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -4.00216817855835,
+                            -1.352401614189148,
+                            5.630181312561035
+                        ],
+                        "Rotation": [
+                            0.16005894541740417,
+                            -0.07094861567020416,
+                            0.18506167829036713
+                        ],
+                        "Scale": [
+                            0.6800305247306824,
+                            0.6800305247306824,
+                            0.6800305247306824
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "3B98F942-44A6-46CD-1601-B78FFE996A5C"
         },
         {
-            "Guid": "4D64B5D3-4C01-DBE1-142F-CF8CAE596227",
-            "TypeName": "UObject"
+            "Guid": "7A5EB188-447E-5781-F126-319864B9B37D",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "42BE7BBD-4C33-3B6D-7CFC-3BADC2ED676A",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.0777149200439453,
+                            -1.2692257165908813,
+                            7.441407680511475
+                        ],
+                        "Rotation": [
+                            0.08028694987297058,
+                            -0.1922302544116974,
+                            0.6023088097572327
+                        ],
+                        "Scale": [
+                            0.8494455218315125,
+                            0.8494455218315125,
+                            0.8494455218315125
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "42BE7BBD-4C33-3B6D-7CFC-3BADC2ED676A"
         },
         {
-            "Guid": "A0FE3A31-4A18-904B-889E-9CB71DBF4A2E",
-            "TypeName": "UObject"
+            "Guid": "872E38BF-451E-193C-452C-2FBB99987523",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "E49D97E6-4480-41D8-3CCF-14B669227D46",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.371004581451416,
+                            -1.3166286945343018,
+                            8.414067268371582
+                        ],
+                        "Rotation": [
+                            0.13705390691757202,
+                            -0.15118712186813354,
+                            -0.11864053457975388
+                        ],
+                        "Scale": [
+                            1.2467604875564575,
+                            1.2467604875564575,
+                            1.2467604875564575
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "E49D97E6-4480-41D8-3CCF-14B669227D46"
         },
         {
-            "Guid": "5741DA37-464B-4E61-3D9C-0F9210A6DB0B",
-            "TypeName": "UObject"
+            "Guid": "53466734-4EFC-2901-E501-FEBAEF308918",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "822DAB4B-45E0-9A9E-E58E-36A91214BE5D",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.4396626949310303,
+                            -1.2349032163619995,
+                            8.341144561767578
+                        ],
+                        "Rotation": [
+                            0.041249245405197144,
+                            -0.24046927690505981,
+                            -0.5528311133384705
+                        ],
+                        "Scale": [
+                            0.7276379466056824,
+                            0.7276379466056824,
+                            0.7276379466056824
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "822DAB4B-45E0-9A9E-E58E-36A91214BE5D"
         },
         {
-            "Guid": "02CFD47E-47C5-B8F8-1B70-4BB4626F482B",
-            "TypeName": "UObject"
+            "Guid": "3C3D0005-4097-851B-4B35-5BBCC9FB4BDB",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "6F4FBC79-400B-1BEC-0148-E9A18FF6C89B",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.43431195616722107,
+                            -1.1859241724014282,
+                            8.71804428100586
+                        ],
+                        "Rotation": [
+                            -0.14030960202217102,
+                            -0.058825328946113586,
+                            0.5718551278114319
+                        ],
+                        "Scale": [
+                            0.6723912358283997,
+                            0.6723912358283997,
+                            0.6723912358283997
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "6F4FBC79-400B-1BEC-0148-E9A18FF6C89B"
         },
         {
-            "Guid": "DAC994EA-4522-DE14-91A6-DFBE1021FE9B",
-            "TypeName": "UObject"
+            "Guid": "13CA5213-4350-37DD-F93C-9DB6A41D90B3",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "D14FAB4A-43A2-C458-AE3F-7F940CD49E8B",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.49544084072113037,
+                            -1.2976919412612915,
+                            6.17791748046875
+                        ],
+                        "Rotation": [
+                            0.044185489416122437,
+                            -0.10792843997478485,
+                            0.32047533988952637
+                        ],
+                        "Scale": [
+                            1.0196952819824219,
+                            1.0196952819824219,
+                            1.0196952819824219
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "D14FAB4A-43A2-C458-AE3F-7F940CD49E8B"
         },
         {
-            "Guid": "F6E27990-4D5A-F7B2-A6EC-D5A4B3915190",
-            "TypeName": "UObject"
+            "Guid": "F92F5E55-4003-128F-2FF5-84801C923539",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "19E8B346-4658-35AB-48BF-D195FB242950",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.3841756582260132,
+                            -1.2430182695388794,
+                            4.821828365325928
+                        ],
+                        "Rotation": [
+                            0.1966284215450287,
+                            -0.1643477976322174,
+                            0.20647254586219788
+                        ],
+                        "Scale": [
+                            0.9647974967956543,
+                            0.9647974967956543,
+                            0.9647974967956543
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "19E8B346-4658-35AB-48BF-D195FB242950"
         },
         {
-            "Guid": "75CE51E6-432F-0194-AB31-CF85CBCAF884",
-            "TypeName": "UObject"
+            "Guid": "6AF4A141-4161-3FEA-856B-9CAC2B635C34",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "28D48369-4B75-D595-7F6F-C3B6E9D32AD2",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.2853243350982666,
+                            -1.230139136314392,
+                            8.76284122467041
+                        ],
+                        "Rotation": [
+                            0.18922975659370422,
+                            0.05556914210319519,
+                            -0.33884674310684204
+                        ],
+                        "Scale": [
+                            0.9214267134666443,
+                            0.9214267134666443,
+                            0.9214267134666443
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "28D48369-4B75-D595-7F6F-C3B6E9D32AD2"
         },
         {
-            "Guid": "EF1EFCE0-4D03-7547-8751-59B71A52F241",
-            "TypeName": "UObject"
+            "Guid": "E4B43F94-4756-D166-713E-6080E1B6476C",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "4C923236-48AF-77F9-8A31-3EA288111427",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.1002840995788574,
+                            -1.2063686847686768,
+                            4.8655619621276855
+                        ],
+                        "Rotation": [
+                            -0.24375495314598083,
+                            -0.02350737154483795,
+                            0.010337566956877708
+                        ],
+                        "Scale": [
+                            1.2667620182037354,
+                            1.2667620182037354,
+                            1.2667620182037354
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "4C923236-48AF-77F9-8A31-3EA288111427"
         },
         {
-            "Guid": "1BEB6FC7-4249-34CC-B43A-738895363FF0",
-            "TypeName": "UObject"
+            "Guid": "1F3859D8-49F1-54B1-CDAC-3DBE7E3572B1",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "4C21634A-457C-DA2A-328D-15A4DF64D884",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            4.10986328125,
+                            -1.182891845703125,
+                            5.380712985992432
+                        ],
+                        "Rotation": [
+                            0.07484611868858337,
+                            0.14580321311950684,
+                            -0.04867924749851227
+                        ],
+                        "Scale": [
+                            0.8296483755111694,
+                            0.8296483755111694,
+                            0.8296483755111694
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "4C21634A-457C-DA2A-328D-15A4DF64D884"
         },
         {
-            "Guid": "06606EB4-4240-15C0-94F9-59B2957A4111",
-            "TypeName": "UObject"
+            "Guid": "EFB650EA-49F2-94BB-583D-4DB49614AE46",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "550FCAD2-4F65-C075-BF80-17A4D30979B6",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -4.024348735809326,
+                            -2.0767831802368164,
+                            6.082461357116699
+                        ],
+                        "Rotation": [
+                            -0.2276216447353363,
+                            0.1257283091545105,
+                            0.23744820058345795
+                        ],
+                        "Scale": [
+                            0.7642568945884705,
+                            0.7642568945884705,
+                            0.7642568945884705
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "550FCAD2-4F65-C075-BF80-17A4D30979B6"
         },
         {
-            "Guid": "1E2AEFBB-446B-300A-E796-42982F81BEAD",
-            "TypeName": "UObject"
+            "Guid": "C5CAFCE0-4A57-9B50-FBF9-B380E7B960E4",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "2D967CFE-4C4B-5273-226E-11B099E9E818",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.2607131004333496,
+                            -2.1158392429351807,
+                            5.132225036621094
+                        ],
+                        "Rotation": [
+                            -0.057507917284965515,
+                            -0.16452676057815552,
+                            -0.14773398637771606
+                        ],
+                        "Scale": [
+                            1.162129521369934,
+                            1.162129521369934,
+                            1.162129521369934
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "2D967CFE-4C4B-5273-226E-11B099E9E818"
         },
         {
-            "Guid": "C669A8C9-4BC8-A7F5-614D-8597E018021C",
-            "TypeName": "UObject"
+            "Guid": "1FE7F52C-4361-2632-468D-DF887CD2BA19",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "22496692-45D0-66FA-CB95-0E9519564DC0",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -2.078552007675171,
+                            -2.108004331588745,
+                            7.817667484283447
+                        ],
+                        "Rotation": [
+                            -0.23271900415420532,
+                            0.2452562153339386,
+                            0.3882724642753601
+                        ],
+                        "Scale": [
+                            0.8473138213157654,
+                            0.8473138213157654,
+                            0.8473138213157654
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "22496692-45D0-66FA-CB95-0E9519564DC0"
         },
         {
-            "Guid": "C871FB2D-44B9-CC12-0BA7-57891A0D0FE4",
-            "TypeName": "UObject"
+            "Guid": "F8FAC333-42B3-458F-57DF-02A4A6E144DC",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "552521A2-4C6F-4A9E-9678-2ABE19CCCF93",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -1.2459772825241089,
+                            -2.224571466445923,
+                            5.285298824310303
+                        ],
+                        "Rotation": [
+                            0.09666293859481812,
+                            0.09583273530006409,
+                            -0.5412260293960571
+                        ],
+                        "Scale": [
+                            1.1870372295379639,
+                            1.1870372295379639,
+                            1.1870372295379639
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "552521A2-4C6F-4A9E-9678-2ABE19CCCF93"
         },
         {
-            "Guid": "78159863-46BC-6C12-08BE-D68096717C4B",
-            "TypeName": "UObject"
+            "Guid": "61209DB9-42AA-A025-8D9C-26861743DED8",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "FEF6CBD5-4D4E-A332-AED5-D4B469CFB6D7",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -0.5653589963912964,
+                            -2.120786190032959,
+                            7.825007438659668
+                        ],
+                        "Rotation": [
+                            0.026733994483947754,
+                            -0.0941879004240036,
+                            0.3222619295120239
+                        ],
+                        "Scale": [
+                            1.1927590370178223,
+                            1.1927590370178223,
+                            1.1927590370178223
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "FEF6CBD5-4D4E-A332-AED5-D4B469CFB6D7"
         },
         {
-            "Guid": "3DC0D108-49E4-6FDE-2D73-1899FC49778A",
-            "TypeName": "UObject"
+            "Guid": "EDB59BEE-4F4A-FA8D-0FE5-7EAB5FF07D13",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "332300AC-4AFB-9726-BE5F-60B3D582E695",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.3193667531013489,
+                            -2.191493034362793,
+                            8.415299415588379
+                        ],
+                        "Rotation": [
+                            0.10476726293563843,
+                            0.15559205412864685,
+                            0.07475240528583527
+                        ],
+                        "Scale": [
+                            1.227826476097107,
+                            1.227826476097107,
+                            1.227826476097107
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "332300AC-4AFB-9726-BE5F-60B3D582E695"
         },
         {
-            "Guid": "B8299EEE-4157-F076-A301-D89B60EBC0D6",
-            "TypeName": "UObject"
+            "Guid": "F92F764F-4FBD-20DB-603E-75A7E5374B15",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "65642532-47E7-57BC-4635-6C817F862B06",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.372787594795227,
+                            -2.161432981491089,
+                            4.868762969970703
+                        ],
+                        "Rotation": [
+                            -0.05697740614414215,
+                            -0.14244693517684937,
+                            -0.34936416149139404
+                        ],
+                        "Scale": [
+                            1.2005314826965332,
+                            1.2005314826965332,
+                            1.2005314826965332
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "65642532-47E7-57BC-4635-6C817F862B06"
         },
         {
-            "Guid": "AC511C87-4DC1-62D0-554F-E6AFAA8D90C3",
-            "TypeName": "UObject"
+            "Guid": "8126A12A-452F-D2DB-4CF4-E8A4FDDE91A3",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "479D9217-459B-82E8-C4DD-0DB51DCF2279",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            2.328603506088257,
+                            -2.006603479385376,
+                            4.6304426193237305
+                        ],
+                        "Rotation": [
+                            0.19822350144386292,
+                            -0.04000358283519745,
+                            -0.02420063316822052
+                        ],
+                        "Scale": [
+                            0.960822582244873,
+                            0.960822582244873,
+                            0.960822582244873
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "479D9217-459B-82E8-C4DD-0DB51DCF2279"
         },
         {
-            "Guid": "131C4B60-48D0-90DE-DC14-F5A099F51655",
-            "TypeName": "UObject"
+            "Guid": "4178F3BF-40C7-C787-54B4-749B55733229",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "5A07CA5F-49F8-A58A-3DBA-138DCB075D91",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            3.1606388092041016,
+                            -2.2215657234191895,
+                            7.98841667175293
+                        ],
+                        "Rotation": [
+                            -0.2052786648273468,
+                            -0.04103375971317291,
+                            0.1751050353050232
+                        ],
+                        "Scale": [
+                            1.153308629989624,
+                            1.153308629989624,
+                            1.153308629989624
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "F8B083F0-4CA4-305D-0BD5-AE80AF54BC34"
+                }
+            ],
+            "GuidRootComponent": "5A07CA5F-49F8-A58A-3DBA-138DCB075D91"
         },
         {
-            "Guid": "35FE2A44-4A04-A048-7F5B-2E92034A859E",
-            "TypeName": "UObject"
+            "Guid": "217BBAB2-436F-CA04-0E67-72891F13838D",
+            "TypeName": "UObject",
+            "Components": [
+                {
+                    "Guid": "98626A3F-41BF-FD5E-898E-5F957C81EEBC",
+                    "TypeName": "UObject",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            4.115715503692627,
+                            -2.005140781402588,
+                            5.990220069885254
+                        ],
+                        "Rotation": [
+                            -0.10548757016658783,
+                            -0.23628824949264526,
+                            0.03180282562971115
+                        ],
+                        "Scale": [
+                            1.0837112665176392,
+                            1.0837112665176392,
+                            1.0837112665176392
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "F104F419-446F-3266-E23B-02A93B7531EA",
+                    "GuidMaterialHandle": "FFA2378C-48F2-09A3-F418-9FADB73D701A",
+                    "GuidPipelineHandle": "63C66DBD-42BC-BA0E-3D8B-F9B42DBFBAEB"
+                }
+            ],
+            "GuidRootComponent": "98626A3F-41BF-FD5E-898E-5F957C81EEBC"
         }
     ]
 }
