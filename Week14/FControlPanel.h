@@ -38,9 +38,6 @@ public:
 
         ImGui::Begin("Control Panel");
 
-        ImGui::Text("FPS: %.1f", ImGui::GetIO().Framerate);
-        ImGui::Separator();
-
         // 2. 단방향 채널: 스폰 이벤트 전송 (UI -> Engine)
         ImGui::Text("Spawn Primitive");
 
@@ -59,7 +56,7 @@ public:
             IM_ARRAYSIZE(PrimitiveTypes));
 
         ImGui::InputInt(
-            "Count",
+            "Number of Objects to Spawn",
             &SpawnCountToRequest);
 
         if (SpawnCountToRequest < 1)
