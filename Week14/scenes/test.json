@@ -1,0 +1,247 @@
+{
+    "Assets": [
+        {
+            "Guid": "3ABCB6F1-4D37-A813-6C49-E0811043F84D",
+            "TypeName": "UMesh",
+            "AssetName": "CylinderMesh",
+            "AssetMetaDataPath": "./Content/Metadata/CylinderMesh.meta"
+        },
+        {
+            "Guid": "3C3ACEF7-4A8D-EB92-42AA-6FB047E0348D",
+            "TypeName": "UMesh",
+            "AssetName": "ConeMesh",
+            "AssetMetaDataPath": "./Content/Metadata/ConeMesh.meta"
+        },
+        {
+            "Guid": "61CD13C0-4AC3-2592-5E7C-AD8ABEF8FEC6",
+            "TypeName": "UColorMaterial",
+            "AssetName": "Red",
+            "AssetMetaDataPath": "./Content/Metadata/RedMaterial.meta"
+        },
+        {
+            "Guid": "104D55AE-44C6-3EE2-82B0-07B029A63E16",
+            "TypeName": "UColorMaterial",
+            "AssetName": "Green",
+            "AssetMetaDataPath": "./Content/Metadata/GreenMaterial.meta"
+        },
+        {
+            "Guid": "A9E31D43-4B92-E94E-9EF4-56B064CB8903",
+            "TypeName": "UColorMaterial",
+            "AssetName": "Blue",
+            "AssetMetaDataPath": "./Content/Metadata/BlueMaterial.meta"
+        },
+        {
+            "Guid": "E3FA7BB3-43DF-2772-9DA5-28823AEE3F65",
+            "TypeName": "UPipeline",
+            "AssetName": "GizmoPipeline",
+            "AssetMetaDataPath": "./Content/Metadata/BasePipeline.meta"
+        },
+        {
+            "Guid": "C59A5C6B-4177-2AC3-A037-C0B8CD779203",
+            "TypeName": "UPipeline",
+            "AssetName": "BasePipeline",
+            "AssetMetaDataPath": "./Content/Metadata/BasePipeline.meta"
+        },
+        {
+            "Guid": "276AAA7F-46FF-CD3D-0B66-839C36D0ECCA",
+            "TypeName": "UPipeline",
+            "AssetName": "AlternatePipeline",
+            "AssetMetaDataPath": "./Content/Metadata/AlternatePipeline.meta"
+        },
+        {
+            "Guid": "2F157A19-4C96-E59E-D4DE-32A61ED69545",
+            "TypeName": "UMesh",
+            "AssetName": "SphereMesh",
+            "AssetMetaDataPath": "./Content/Metadata/TorusMesh.meta"
+        },
+        {
+            "Guid": "4A7963F4-45AA-F641-5305-A38E8D6366A7",
+            "TypeName": "UColorMaterial",
+            "AssetName": "GreyMaterial",
+            "AssetMetaDataPath": "./Content/Metadata/GreyMaterial.meta"
+        }
+    ],
+    "Actors": [
+        {
+            "Guid": "924D0F1B-4758-1624-6649-F289F16E21E5",
+            "TypeName": "AActor",
+            "Components": [
+                {
+                    "Guid": "DC4CAD99-4097-67B3-D34A-179C0034AA47",
+                    "TypeName": "UCameraComponent",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            6.166955947875977,
+                            6.401010513305664,
+                            5.090039253234863
+                        ],
+                        "Rotation": [
+                            0.7409989833831787,
+                            -1.5329992771148682,
+                            0.0
+                        ],
+                        "Scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "FOV": 1.0471999645233154,
+                    "AspectRatio": 1.7777777910232544,
+                    "NearPlane": 0.10000000149011612,
+                    "FarPlane": 1000.0
+                }
+            ],
+            "GuidRootComponent": "DC4CAD99-4097-67B3-D34A-179C0034AA47"
+        },
+        {
+            "Guid": "7FF19757-4374-8A9B-882F-BCBEBE4AA03B",
+            "TypeName": "AActor",
+            "Components": [
+                {
+                    "Guid": "6AD9E24B-4E4A-C86F-F931-AEBB31630B6E",
+                    "TypeName": "UStaticMeshComponent",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            1.2036736011505127,
+                            0.6748847961425781,
+                            5.237297058105469
+                        ],
+                        "Rotation": [
+                            -0.0,
+                            0.0,
+                            -2.1041808128356934
+                        ],
+                        "Scale": [
+                            1.0000001192092896,
+                            3.650392770767212,
+                            1.0
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "3ABCB6F1-4D37-A813-6C49-E0811043F84D",
+                    "GuidMaterialHandle": "61CD13C0-4AC3-2592-5E7C-AD8ABEF8FEC6",
+                    "GuidPipelineHandle": "C59A5C6B-4177-2AC3-A037-C0B8CD779203"
+                },
+                {
+                    "Guid": "3B434B70-46A1-E3BA-D217-9B8B1DA70A9B",
+                    "TypeName": "UCollisionComponent",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Rotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "bVisible": true,
+                    "Parent": "6AD9E24B-4E4A-C86F-F931-AEBB31630B6E",
+                    "OBB_Center": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "OBB_Extent": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ],
+                    "OBB_Orientation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "bCollisionEnabled": true
+                }
+            ],
+            "GuidRootComponent": "6AD9E24B-4E4A-C86F-F931-AEBB31630B6E"
+        },
+        {
+            "Guid": "5CFF943A-4768-6522-E20D-6DA7D4F2BDE9",
+            "TypeName": "AActor",
+            "Components": [
+                {
+                    "Guid": "E892E70C-48CA-9E1C-FE91-6F8194D304EB",
+                    "TypeName": "UStaticMeshComponent",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            -3.7870001792907715,
+                            2.4425888061523438,
+                            5.221790790557861
+                        ],
+                        "Rotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "bVisible": true,
+                    "GuidMeshHandle": "3ABCB6F1-4D37-A813-6C49-E0811043F84D",
+                    "GuidMaterialHandle": "61CD13C0-4AC3-2592-5E7C-AD8ABEF8FEC6",
+                    "GuidPipelineHandle": "C59A5C6B-4177-2AC3-A037-C0B8CD779203"
+                },
+                {
+                    "Guid": "F9792BBC-4D75-7045-38A4-B184C76307F4",
+                    "TypeName": "UCollisionComponent",
+                    "bActive": true,
+                    "Transform": {
+                        "Position": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Rotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "Scale": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ]
+                    },
+                    "bVisible": true,
+                    "Parent": "E892E70C-48CA-9E1C-FE91-6F8194D304EB",
+                    "OBB_Center": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "OBB_Extent": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ],
+                    "OBB_Orientation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "bCollisionEnabled": true
+                }
+            ],
+            "GuidRootComponent": "E892E70C-48CA-9E1C-FE91-6F8194D304EB"
+        }
+    ]
+}
