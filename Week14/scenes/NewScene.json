@@ -1,266 +1,266 @@
 {
     "Assets": [
         {
-            "Guid": "39014DE7-490B-6B79-7EAE-B690B92E801E",
+            "Guid": "57D34645-48E5-B0AA-3921-829BB906618A",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "CylinderMesh",
             "AssetMetaDataPath": "./Content/Metadata/CylinderMesh.meta"
         },
         {
-            "Guid": "BBFF4470-4411-840B-51C3-33BE6A9CF341",
+            "Guid": "3D9AB0BB-49F5-A64E-7A61-CCB3EF600123",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "ConeMesh",
             "AssetMetaDataPath": "./Content/Metadata/ConeMesh.meta"
         },
         {
-            "Guid": "C98CE65E-48B7-E702-3938-148C80B56BDD",
+            "Guid": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "CubeMesh",
             "AssetMetaDataPath": "./Content/Metadata/CubeMesh.meta"
         },
         {
-            "Guid": "40822EF4-4F5F-D733-40D5-D39F39962B5E",
+            "Guid": "9E3AF234-4B3E-F06C-996A-C99719357A3B",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "GizmoTorusMesh",
             "AssetMetaDataPath": "./Content/Metadata/GizmoTorusMesh.meta"
         },
         {
-            "Guid": "99CD20E1-45AB-F734-211A-D790D333491D",
+            "Guid": "50D70AC3-40B2-CBD1-E3DB-6499F2613547",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "Red",
             "AssetMetaDataPath": "./Content/Metadata/RedMaterial.meta"
         },
         {
-            "Guid": "24416A81-4686-3ABB-C16B-8EBA659C2070",
+            "Guid": "1983E6F5-4042-58A4-21D4-398D21C2E2F2",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "Green",
             "AssetMetaDataPath": "./Content/Metadata/GreenMaterial.meta"
         },
         {
-            "Guid": "BE9570FE-43AC-9604-C38B-0FAEE1E0DD9B",
+            "Guid": "FB56461C-436D-6FBF-582B-82A6C92D18DC",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "Blue",
             "AssetMetaDataPath": "./Content/Metadata/BlueMaterial.meta"
         },
         {
-            "Guid": "1A3978B2-4EE0-5E4D-40F2-1F836A7C6763",
+            "Guid": "1A065683-46C5-FDD1-FEAB-FD8389A21621",
             "TypeName": "UPipeline",
             "Name": "UObject",
             "AssetName": "GizmoPipeline",
             "AssetMetaDataPath": "./Content/Metadata/GizmoPipeline.meta"
         },
         {
-            "Guid": "425C4A85-46A4-03C0-CBFC-F38B31A86B88",
+            "Guid": "C02B169B-487C-8DE9-B822-B6B4568CD39D",
             "TypeName": "UPipeline",
             "Name": "UObject",
             "AssetName": "BasePipeline",
             "AssetMetaDataPath": "./Content/Metadata/BasePipeline.meta"
         },
         {
-            "Guid": "77FCC1F3-40BA-E8AF-22CD-4B8C1A697625",
+            "Guid": "FA0434D5-4DB6-3280-1629-01BFE8ED7498",
             "TypeName": "UPipeline",
             "Name": "UObject",
             "AssetName": "AlternatePipeline",
             "AssetMetaDataPath": "./Content/Metadata/AlternatePipeline.meta"
         },
         {
-            "Guid": "F2CEABA7-43DF-6753-3EAF-9A8682CEE81E",
+            "Guid": "8B5770C4-4D02-CBD3-6393-90928CDA17FE",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "SphereMesh",
             "AssetMetaDataPath": "./Content/Metadata/SphereMesh.meta"
         },
         {
-            "Guid": "C3529851-420C-8B1D-AD83-9DB9D1BC953D",
+            "Guid": "66FBB8B2-43A2-70A1-CFD3-F2834616BEEB",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "PlaneMesh",
             "AssetMetaDataPath": "./Content/Metadata/PlaneMesh.meta"
         },
         {
-            "Guid": "3E4ADEDA-4D2D-35CE-B416-7FB4DD0B3CAB",
+            "Guid": "6DBC9BF2-4D94-546E-1E8D-61A17F3BD63C",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "TorusMesh",
             "AssetMetaDataPath": "./Content/Metadata/TorusMesh.meta"
         },
         {
-            "Guid": "A29298A9-469D-7FC4-CD2D-05B25D8AB098",
+            "Guid": "A15F9D13-4FD3-43C7-A2EF-BBA231C5C4D2",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "CapsuleMesh",
             "AssetMetaDataPath": "./Content/Metadata/CapsuleMesh.meta"
         },
         {
-            "Guid": "99FF0618-4193-08A8-3FE4-27AF11C01D7C",
+            "Guid": "CA56D57B-4B9E-A57B-5E21-9BBA2B4D98E6",
             "TypeName": "UMesh",
             "Name": "UObject",
             "AssetName": "PyrimidMesh",
             "AssetMetaDataPath": "./Content/Metadata/PyramidMesh.meta"
         },
         {
-            "Guid": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
+            "Guid": "D0117548-430D-C998-68D3-F5BA75599C97",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "GreyMaterial",
             "AssetMetaDataPath": "./Content/Metadata/GreyMaterial.meta"
         },
         {
-            "Guid": "6A2BEA0E-4F44-4374-1728-B68E289059BE",
+            "Guid": "CA9C54AA-46D8-681F-80BD-A18B3FA84F76",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "RedMaterial",
             "AssetMetaDataPath": "./Content/Metadata/RedMaterial.meta"
         },
         {
-            "Guid": "FAE0649F-4099-111F-9362-D8B2FE0C89D4",
+            "Guid": "03447DB3-4220-9E1E-CE4B-B391B323B1F5",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "GreenMaterial",
             "AssetMetaDataPath": "./Content/Metadata/GreenMaterial.meta"
         },
         {
-            "Guid": "5DF032DE-446F-8DBA-5577-939ED568A79A",
+            "Guid": "69F927EF-4FA1-5A08-BA3B-6C9EE7663F4D",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "BlueMaterial",
             "AssetMetaDataPath": "./Content/Metadata/BlueMaterial.meta"
         },
         {
-            "Guid": "7AE08214-4104-079C-91F5-1AB23D718B78",
+            "Guid": "66AF2F95-4355-4F72-4D0C-F3BFE10F9F17",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "YellowMaterial",
             "AssetMetaDataPath": "./Content/Metadata/YellowMaterial.meta"
         },
         {
-            "Guid": "8A8D7C64-43B3-2919-EA5E-918E4C7575D2",
+            "Guid": "CE5974A5-48E7-1573-B1DD-64A42462ECC9",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "AmberMaterial",
             "AssetMetaDataPath": "./Content/Metadata/AmberMaterial.meta"
         },
         {
-            "Guid": "115DEF62-438B-0DC5-5AE1-0AA6FB075899",
+            "Guid": "FA1645DC-4F49-D9E7-8670-319ECC11011E",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "BrownMaterial",
             "AssetMetaDataPath": "./Content/Metadata/BrownMaterial.meta"
         },
         {
-            "Guid": "D98B206E-49DB-897C-C3AF-9185F04D53C5",
+            "Guid": "FB03FD81-43B7-31F9-2D5B-C8B18D69E6FB",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "CyanMaterial",
             "AssetMetaDataPath": "./Content/Metadata/CyanMaterial.meta"
         },
         {
-            "Guid": "EF1D9C61-480A-15FD-3F44-36897677BD3A",
+            "Guid": "DCE53996-48EE-C721-5100-4BA572243F6C",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "LimeMaterial",
             "AssetMetaDataPath": "./Content/Metadata/LimeMaterial.meta"
         },
         {
-            "Guid": "09C09276-4C5F-B396-0815-F19950C29FA4",
+            "Guid": "B633B690-486A-4E25-D36E-F8A78D4CABB8",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "MagentaMaterial",
             "AssetMetaDataPath": "./Content/Metadata/MagentaMaterial.meta"
         },
         {
-            "Guid": "2111F4D0-476F-7483-0201-7584D6E12787",
+            "Guid": "6E7FA7B2-43C3-E13F-6091-548C162DFBC0",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "NavyMaterial",
             "AssetMetaDataPath": "./Content/Metadata/NavyMaterial.meta"
         },
         {
-            "Guid": "2C9F2605-46CA-637F-7049-38A44338F196",
+            "Guid": "8C7606A8-4270-799A-866F-C694A1E7A628",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "OrangeMaterial",
             "AssetMetaDataPath": "./Content/Metadata/OrangeMaterial.meta"
         },
         {
-            "Guid": "1F805100-4EE3-FB30-9237-238D7972EBDB",
+            "Guid": "2ED42DEA-4F9F-31A7-70B3-CAA4BAC25ECE",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "PinkMaterial",
             "AssetMetaDataPath": "./Content/Metadata/PinkMaterial.meta"
         },
         {
-            "Guid": "05BFCE21-49D6-DC09-C2F5-34BE486B4EF5",
+            "Guid": "2F98B07E-46D4-A050-600F-FA8FF674158E",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "PurpleMaterial",
             "AssetMetaDataPath": "./Content/Metadata/PurpleMaterial.meta"
         },
         {
-            "Guid": "F73B56D9-4452-43EC-4C7D-B5B80D875FB2",
+            "Guid": "69A195A8-49AC-62EE-D969-B09BEF924B3C",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "TealMaterial",
             "AssetMetaDataPath": "./Content/Metadata/TealMaterial.meta"
         },
         {
-            "Guid": "28BF4C0E-49D3-77B0-3B23-BBB86FE987F3",
+            "Guid": "4809BAAA-459A-3182-028A-CEAC7D6DFB78",
             "TypeName": "UColorMaterial",
             "Name": "UObject",
             "AssetName": "WhiteMaterial",
             "AssetMetaDataPath": "./Content/Metadata/WhiteMaterial.meta"
         },
         {
-            "Guid": "371F9A51-47A7-859E-D6FB-9D9EB8868074",
+            "Guid": "2B39AC65-4CF1-CCDF-0B53-FBAF08331A31",
             "TypeName": "UPipeline",
             "Name": "UObject",
             "AssetName": "TexturedPipeline",
             "AssetMetaDataPath": "./Content/Metadata/TexturedTestPipeline.meta"
         },
         {
-            "Guid": "77D8301E-4609-2490-BC76-E680688BA02C",
+            "Guid": "460A224B-4314-0F93-C708-3185B79DB4C6",
             "TypeName": "UTexture",
             "Name": "UObject",
             "AssetName": "PlankTexture",
             "AssetMetaDataPath": "./Content/Metadata/TexturedTestTexture.meta"
         },
         {
-            "Guid": "BB2F15F8-4086-EEC7-9D97-0E90405BFDBB",
+            "Guid": "68CB96C8-4D67-A884-B590-209C406E9031",
             "TypeName": "UTexturedMaterial",
             "Name": "UObject",
             "AssetName": "TexturedMaterial",
             "AssetMetaDataPath": "./Content/Metadata/TexturedTestMaterial.meta"
         },
         {
-            "Guid": "1D4B29AA-4840-08AA-339C-95AF9FD04FBA",
+            "Guid": "7DB013FE-446F-DAA7-0118-CB985F1FBCB9",
             "TypeName": "UPipeline",
             "Name": "UObject",
             "AssetName": "TextPipeline",
             "AssetMetaDataPath": "./Content/Metadata/TextPipeline.meta"
         },
         {
-            "Guid": "71589247-4418-FA14-8EEC-159528E0D8EA",
+            "Guid": "59A7A0D1-45B8-78D5-84F4-AE8DEFBB718B",
             "TypeName": "UTexture",
             "Name": "UObject",
             "AssetName": "AsciiFontTexture",
             "AssetMetaDataPath": "./Content/Metadata/AsciiFontTexture.meta"
         },
         {
-            "Guid": "E6538089-4D14-6756-31B5-3AB6D6BD8408",
+            "Guid": "53380A76-4325-858B-2B02-21B8E0DC91D4",
             "TypeName": "UFont",
             "Name": "UObject",
             "AssetName": "AsciiFont",
             "AssetMetaDataPath": ""
         },
         {
-            "Guid": "9EE0235E-4CBD-D746-9FDB-0083CC0A81C8",
+            "Guid": "1F0634FB-4580-665A-0BAE-14BF9BEBDF29",
             "TypeName": "UKFont",
             "Name": "UObject",
             "AssetName": "KoreanFont",
@@ -269,12 +269,12 @@
     ],
     "Actors": [
         {
-            "Guid": "85C71B16-4D4C-F587-3E0B-02933C9822D4",
+            "Guid": "C4524295-43A7-D183-B4CC-EDB3904978AE",
             "TypeName": "AActor",
             "Name": "UObject",
             "Components": [
                 {
-                    "Guid": "E30AF4C9-4D22-1587-542C-6E8D0DAC816B",
+                    "Guid": "10024A16-4898-F9DC-D9E7-2290B02FD293",
                     "TypeName": "UKTextRenderComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -302,15 +302,15 @@
                     "bVisible": true
                 }
             ],
-            "GuidRootComponent": "E30AF4C9-4D22-1587-542C-6E8D0DAC816B"
+            "GuidRootComponent": "10024A16-4898-F9DC-D9E7-2290B02FD293"
         },
         {
-            "Guid": "83900EBD-4A9F-1E88-F6F6-EFBD047911C5",
+            "Guid": "1CF0716B-4DF6-2274-C671-E1BAB615ACBB",
             "TypeName": "AActor",
             "Name": "UObject",
             "Components": [
                 {
-                    "Guid": "C1F12301-40B9-9480-4E62-1499C33FF3A5",
+                    "Guid": "320F8D14-4BAA-4DAC-028A-95AA5835E17A",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -336,12 +336,12 @@
                     },
                     "Parent": "00000000-0000-0000-0000-000000000000",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "9D92364C-41A4-2809-7AF4-FA943B07D6BD",
+                    "Guid": "BC190DC0-4173-0237-8EC0-86AC981DFAEB",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -365,14 +365,14 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "C1F12301-40B9-9480-4E62-1499C33FF3A5",
+                    "Parent": "320F8D14-4BAA-4DAC-028A-95AA5835E17A",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "C768ACE7-4D32-FAC6-D068-78AFF2552EFD",
+                    "Guid": "E70D7870-4262-1E55-FA1E-2FA5DD00A61C",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -396,14 +396,14 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "9D92364C-41A4-2809-7AF4-FA943B07D6BD",
+                    "Parent": "BC190DC0-4173-0237-8EC0-86AC981DFAEB",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "691105C7-4A79-FB22-94F6-AC818A347D39",
+                    "Guid": "667E9029-4859-D684-88BE-F8A212E99771",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -427,14 +427,14 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "C768ACE7-4D32-FAC6-D068-78AFF2552EFD",
+                    "Parent": "E70D7870-4262-1E55-FA1E-2FA5DD00A61C",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "2AD1FF83-443F-986F-69A7-0DAB8CD3D6D9",
+                    "Guid": "C4A26869-4E8C-1DBB-B875-A1BA5E008FB5",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -458,14 +458,14 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "691105C7-4A79-FB22-94F6-AC818A347D39",
+                    "Parent": "667E9029-4859-D684-88BE-F8A212E99771",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "9FC80942-48D0-44C1-65CA-169B7CCBCDC2",
+                    "Guid": "AC511A2A-4054-2DA6-A53D-4194ED16AD1A",
                     "TypeName": "UBoxColliderComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -489,10 +489,10 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "C1F12301-40B9-9480-4E62-1499C33FF3A5",
+                    "Parent": "320F8D14-4BAA-4DAC-028A-95AA5835E17A",
                     "bVisible": true,
                     "bCollisionEnabled": true,
-                    "GuidMeshComponent": "C1F12301-40B9-9480-4E62-1499C33FF3A5",
+                    "GuidMeshComponent": "320F8D14-4BAA-4DAC-028A-95AA5835E17A",
                     "OBB_Center": [
                         0.0,
                         0.0,
@@ -511,15 +511,15 @@
                     ]
                 }
             ],
-            "GuidRootComponent": "C1F12301-40B9-9480-4E62-1499C33FF3A5"
+            "GuidRootComponent": "320F8D14-4BAA-4DAC-028A-95AA5835E17A"
         },
         {
-            "Guid": "BB91CE63-471C-CFFA-2107-DBBBA53B5B12",
+            "Guid": "B546C9BC-4D73-C551-7C00-819B132BEE30",
             "TypeName": "AActor",
             "Name": "UObject",
             "Components": [
                 {
-                    "Guid": "5C810A8D-4FF4-15FB-0FCF-779CBF9C2AAE",
+                    "Guid": "AEC3477F-4B6C-6487-CF19-EB8CA1FBB477",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -545,12 +545,12 @@
                     },
                     "Parent": "00000000-0000-0000-0000-000000000000",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "693C2DB6-41AE-7A8F-5E4F-5FB8C721CC96",
+                    "Guid": "20AE7E5B-419D-9D13-F609-08A40AFAF717",
                     "TypeName": "UBoxColliderComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -574,10 +574,10 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "5C810A8D-4FF4-15FB-0FCF-779CBF9C2AAE",
+                    "Parent": "AEC3477F-4B6C-6487-CF19-EB8CA1FBB477",
                     "bVisible": true,
                     "bCollisionEnabled": true,
-                    "GuidMeshComponent": "5C810A8D-4FF4-15FB-0FCF-779CBF9C2AAE",
+                    "GuidMeshComponent": "AEC3477F-4B6C-6487-CF19-EB8CA1FBB477",
                     "OBB_Center": [
                         0.0,
                         0.0,
@@ -596,15 +596,15 @@
                     ]
                 }
             ],
-            "GuidRootComponent": "5C810A8D-4FF4-15FB-0FCF-779CBF9C2AAE"
+            "GuidRootComponent": "AEC3477F-4B6C-6487-CF19-EB8CA1FBB477"
         },
         {
-            "Guid": "26F25D35-449B-4B5F-7319-7693F6F52826",
+            "Guid": "EC938700-45EC-50E5-5201-468C56CA0602",
             "TypeName": "AActor",
             "Name": "UObject",
             "Components": [
                 {
-                    "Guid": "65DACF64-45C3-34F8-62C4-48BA8752C379",
+                    "Guid": "FB254EE3-4E3E-0767-233F-EDBEF2360647",
                     "TypeName": "UStaticMeshComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -628,14 +628,14 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "5C810A8D-4FF4-15FB-0FCF-779CBF9C2AAE",
+                    "Parent": "AEC3477F-4B6C-6487-CF19-EB8CA1FBB477",
                     "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "370AFE3C-4526-72C1-86EA-EDAE1E5A3B32",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
+                    "GuidMeshHandle": "21D57DA0-49BF-D5C9-BA80-19A6AE964D3D",
+                    "GuidMaterialHandle": "D0117548-430D-C998-68D3-F5BA75599C97",
+                    "GuidPipelineHandle": "C02B169B-487C-8DE9-B822-B6B4568CD39D"
                 },
                 {
-                    "Guid": "CC5D7590-4936-CD78-95BB-D79C84338B39",
+                    "Guid": "C3DDDAC8-4F38-5DF7-9F47-8582B412BED4",
                     "TypeName": "UBoxColliderComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -659,10 +659,10 @@
                         "bAbsoluteRotation": false,
                         "bAbsoluteScale": false
                     },
-                    "Parent": "65DACF64-45C3-34F8-62C4-48BA8752C379",
+                    "Parent": "FB254EE3-4E3E-0767-233F-EDBEF2360647",
                     "bVisible": true,
                     "bCollisionEnabled": true,
-                    "GuidMeshComponent": "65DACF64-45C3-34F8-62C4-48BA8752C379",
+                    "GuidMeshComponent": "FB254EE3-4E3E-0767-233F-EDBEF2360647",
                     "OBB_Center": [
                         0.0,
                         0.0,
@@ -681,15 +681,15 @@
                     ]
                 }
             ],
-            "GuidRootComponent": "65DACF64-45C3-34F8-62C4-48BA8752C379"
+            "GuidRootComponent": "FB254EE3-4E3E-0767-233F-EDBEF2360647"
         },
         {
-            "Guid": "669480CA-4988-42E8-D36B-45AE20F6CA53",
+            "Guid": "7C74BF9C-491D-981B-CF2B-578A56654D0A",
             "TypeName": "AActor",
             "Name": "UObject",
             "Components": [
                 {
-                    "Guid": "428F027A-4C83-AD3C-5EAB-E39073534E51",
+                    "Guid": "97C63964-4A6B-B9F1-3071-258749F6FB28",
                     "TypeName": "UCameraComponent",
                     "Name": "UObject",
                     "bActive": true,
@@ -700,9 +700,9 @@
                             5.0
                         ],
                         "Rotation": [
-                            0.428999662399292,
-                            -2.6880016326904297,
-                            0.0
+                            -0.7349756360054016,
+                            2.0978875160217285,
+                            0.005811277311295271
                         ],
                         "Scale": [
                             1.0,
@@ -720,46 +720,7 @@
                     "FarPlane": 1000.0
                 }
             ],
-            "GuidRootComponent": "428F027A-4C83-AD3C-5EAB-E39073534E51"
-        },
-        {
-            "Guid": "F1EC95D8-4646-B357-2EB4-54A68F7E7386",
-            "TypeName": "AActor",
-            "Name": "UObject",
-            "Components": [
-                {
-                    "Guid": "49844785-4848-5BC7-7EA7-C284DE8DFC2B",
-                    "TypeName": "UStaticMeshComponent",
-                    "Name": "UObject",
-                    "bActive": true,
-                    "Transform": {
-                        "Position": [
-                            0.01642322540283203,
-                            -3.393357992172241,
-                            3.4207005500793457
-                        ],
-                        "Rotation": [
-                            0.0,
-                            0.0,
-                            0.0
-                        ],
-                        "Scale": [
-                            1.0,
-                            1.0,
-                            1.0
-                        ],
-                        "bAbsoluteLocation": false,
-                        "bAbsoluteRotation": false,
-                        "bAbsoluteScale": false
-                    },
-                    "Parent": "00000000-0000-0000-0000-000000000000",
-                    "bVisible": true,
-                    "GuidMeshHandle": "C98CE65E-48B7-E702-3938-148C80B56BDD",
-                    "GuidMaterialHandle": "6A2BEA0E-4F44-4374-1728-B68E289059BE",
-                    "GuidPipelineHandle": "425C4A85-46A4-03C0-CBFC-F38B31A86B88"
-                }
-            ],
-            "GuidRootComponent": "49844785-4848-5BC7-7EA7-C284DE8DFC2B"
+            "GuidRootComponent": "97C63964-4A6B-B9F1-3071-258749F6FB28"
         }
     ]
 }
