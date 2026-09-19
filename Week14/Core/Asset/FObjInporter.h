@@ -1,6 +1,8 @@
 #pragma once
 #include <d3d11.h>
 
+#include "FObjInfo.h"
+
 class FAssetRegistry;
 class UMesh;
 
