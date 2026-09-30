@@ -3,6 +3,7 @@
 #include "Core/Asset/IAssetRegistry.h"
 #include "Asset/UMaterial.h"
 #include "Asset/UMesh.h"
+#include "FLODSelection.h"
 
 #include <algorithm>
 #include <cstring>
@@ -71,11 +72,14 @@ const TArray<FMatrix>& FRenderQueue::GetGizmoTransforms() const {
 }
 
 bool FRenderQueue::IsSceneCacheCurrent(const FRenderScene& Scene, const FRenderView& View) const {
+    const float ViewportHeight{View.mTarget != nullptr ? View.mTarget->GetViewport().Height : 0.0f};
+    if (mSceneCacheKey.mViewportHeight != ViewportHeight) { return false; }
     return mSceneCacheKey.mScene == &Scene && mSceneCacheKey.mSceneId == Scene.GetId() && mSceneCacheKey.mObjectRevision == Scene.GetRevision() && mSceneCacheKey.mTemplateRevision == Scene.GetTemplateRevision() && IsSameMatrix(mSceneCacheKey.mCamera.mView, View.mCamera.mView) && IsSameMatrix(mSceneCacheKey.mCamera.mProjection, View.mCamera.mProjection) && IsSameMatrix(mSceneCacheKey.mCamera.mViewProjection, View.mCamera.mViewProjection) && IsSameFrustum(mSceneCacheKey.mCamera.mViewFrustum, View.mCamera.mViewFrustum) && mSceneCacheKey.mSelectedActorHandle == View.mSelectedActorHandle && mSceneCacheKey.mUseLOD == View.mUseLOD && mSceneCacheKey.mRenderSky == View.mSettings.mBRenderSky && mSceneCacheKey.mSceneGeometry == View.IsPassEnabled(ERenderPass::SceneGeometry) && mSceneCacheKey.mSelectionOutline == View.IsPassEnabled(ERenderPass::SelectionOutline);
 }
 
 void FRenderQueue::CommitSceneCache(const FRenderScene& Scene, const FRenderView& View) {
-    mSceneCacheKey = FSceneCacheKey{&Scene, Scene.GetId(), Scene.GetRevision(), Scene.GetTemplateRevision(), View.mCamera, View.mSelectedActorHandle, View.mUseLOD, View.mSettings.mBRenderSky, View.IsPassEnabled(ERenderPass::SceneGeometry), View.IsPassEnabled(ERenderPass::SelectionOutline)};
+    const float ViewportHeight{View.mTarget != nullptr ? View.mTarget->GetViewport().Height : 0.0f};
+    mSceneCacheKey = FSceneCacheKey{&Scene, Scene.GetId(), Scene.GetRevision(), Scene.GetTemplateRevision(), View.mCamera, ViewportHeight, View.mSelectedActorHandle, View.mUseLOD, View.mSettings.mBRenderSky, View.IsPassEnabled(ERenderPass::SceneGeometry), View.IsPassEnabled(ERenderPass::SelectionOutline)};
 }
 
 void FRenderQueue::BuildSceneItems(const FRenderScene& Scene, const FRenderView& View) {
@@ -89,6 +93,7 @@ void FRenderQueue::BuildSceneItems(const FRenderScene& Scene, const FRenderView&
 
     const bool Perspective{std::abs(View.mCamera.mProjection.M[2][3]) > 1e-6f};
     const float ProjectionScale{std::abs(View.mCamera.mProjection.M[1][1])};
+    const float ViewportHeight{View.mTarget != nullptr ? View.mTarget->GetViewport().Height : 0.0f};
 
     Scene.CollectVisibleObjects(View.mCamera, mVisibleObjectIndices, mBoundaryObjectPositions);
 
@@ -105,20 +110,26 @@ void FRenderQueue::BuildSceneItems(const FRenderScene& Scene, const FRenderView&
             continue;
         }
 
-        const Uint32 LODLevel{Group.mSky || !View.mUseLOD ? 0 : SelectLODLevel(Object, Group, View.mCamera, ProjectionScale, Perspective)};
-        const FRenderTemplateRange& TemplateRange{Group.mTemplateRangesByLOD[LODLevel]};
-        if (TemplateRange.mTemplateCount == 0) {
-            continue;
-        }
-
         const bool Selected{View.mSelectedActorHandle.IsValid() && Object.mOwnerHandle == View.mSelectedActorHandle};
         const Uint32 Flags{Object.mFlags | (Selected ? SelectedFlag : 0)};
         const Uint32 BucketFlag{(Flags & SelectedFlag) != 0 ? 1u : 0u};
-        mVisibleObjects.push_back(FVisibleObject{ObjectIndex, LODLevel, Flags});
-
-        for (Uint32 Index{}; Index < TemplateRange.mTemplateCount; ++Index) {
-            ++mBucketCounts[(TemplateRange.mFirstTemplateIndex + Index) * 2 + BucketFlag];
+        FLODSelection LOD{};
+        if (!Group.mSky && View.mUseLOD) {
+            LOD = SelectMeshLOD(CalculateScreenSize(Object, View.mCamera, ProjectionScale, Perspective),
+                ViewportHeight, Group.mAvailableLODMask, Object.mCullable && BucketFlag == 0);
         }
+        if (LOD.mCulled) { continue; }
+
+        auto AddLevel = [&](Uint32 Level, float Dither) {
+            const FRenderTemplateRange& Range{Group.mTemplateRangesByLOD[Level]};
+            if (Range.mTemplateCount == 0) { return; }
+            mVisibleObjects.push_back(FVisibleObject{ObjectIndex, Level, Flags, Dither});
+            for (Uint32 Index{}; Index < Range.mTemplateCount; ++Index) {
+                ++mBucketCounts[(Range.mFirstTemplateIndex + Index) * 2 + BucketFlag];
+            }
+        };
+        AddLevel(LOD.mLevel, LOD.mDither);
+        if (LOD.mNextLevel != UINT32_MAX) { AddLevel(LOD.mNextLevel, -LOD.mDither); }
     }
 
     std::size_t TotalRecords{};
@@ -151,7 +162,7 @@ void FRenderQueue::BuildSceneItems(const FRenderScene& Scene, const FRenderView&
         for (Uint32 Index{}; Index < TemplateRange.mTemplateCount; ++Index) {
             const Uint32 TemplateIndex{TemplateRange.mFirstTemplateIndex + Index};
             const Uint32 Destination{mBucketWritePositions[TemplateIndex * 2 + BucketFlag]++};
-            mDrawRecords[Destination] = FMeshDrawRecord{VisibleObject.mObjectIndex, Templates[TemplateIndex].mMaterialIndex, VisibleObject.mFlags, 0};
+            mDrawRecords[Destination] = FMeshDrawRecord{VisibleObject.mObjectIndex, Templates[TemplateIndex].mMaterialIndex, VisibleObject.mFlags, VisibleObject.mLODDither};
         }
     }
 }
@@ -190,15 +201,10 @@ void FRenderQueue::BuildGizmoItems(const IAssetRegistry* Registry, const TArray<
     }
 }
 
-Uint32 FRenderQueue::SelectLODLevel(const FRenderSceneObject& Object, const FRenderTemplateGroup& Group, const CameraProbe& Camera, float ProjectionScale, bool Perspective) const {
-    // LOD0만 있는 메시에는 화면 크기 계산이 필요 없다.
-    if ((Group.mAvailableLODMask & ~1u) == 0) {
-        return 0;
-    }
-
+float FRenderQueue::CalculateScreenSize(const FRenderSceneObject& Object, const CameraProbe& Camera, float ProjectionScale, bool Perspective) const {
     const DirectX::BoundingSphere& Bounds{Object.mWorldSphereBounds};
     if (Bounds.Radius <= 1e-4f || !std::isfinite(Bounds.Radius)) {
-        return 0;
+        return 0.0f;
     }
 
     float ScreenSize{Bounds.Radius * ProjectionScale};
@@ -209,17 +215,5 @@ Uint32 FRenderQueue::SelectLODLevel(const FRenderSceneObject& Object, const FRen
         ScreenSize /= (std::max)(std::abs(ViewDepth), 1e-4f);
     }
 
-    Uint32 Level{GLODCount - 1};
-    for (Uint32 Index{}; Index < GLODCount; ++Index) {
-        if (ScreenSize >= GLODSettings[Index].mScreenSize) {
-            Level = Index;
-            break;
-        }
-    }
-
-    while (Level > 0 && (Group.mAvailableLODMask & (1u << Level)) == 0) {
-        --Level;
-    }
-
-    return Level;
+    return ScreenSize;
 }
