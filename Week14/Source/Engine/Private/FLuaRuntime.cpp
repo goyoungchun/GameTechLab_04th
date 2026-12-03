@@ -1,0 +1,242 @@
+#include "FLuaRuntime.h"
+
+#include "Asset/FAssetManager.h"
+#include "Core/Base/ErrorHandler.h"
+#include "Core/FilePath.h"
+#include "Engine/AActor.h"
+#include "Engine/Component/ULuaScriptComponent.h"
+#include "Engine/UWorld.h"
+
+#include <Windows.h>
+#include <mmsystem.h>
+#include <utility>
+
+#pragma comment(lib, "winmm.lib")
+
+using namespace Engine;
+using namespace Script;
+
+namespace {
+
+    // PlaySound supplies one asynchronous waveform channel per process.
+    const FLuaScriptInstance* WaveOwner{};
+
+    void StopWave(const FLuaScriptInstance& Instance) {
+        if (WaveOwner == &Instance) {
+            PlaySoundW(nullptr, nullptr, 0);
+            WaveOwner = nullptr;
+        }
+    }
+
+}
+
+FLuaRuntime::FLuaRuntime(Engine::UWorld& World)
+    : mWorld{World} {
+    RegisterBindings(mLuaVM.GetState());
+}
+
+FLuaRuntime::~FLuaRuntime() {
+    for (auto& Entry : mInstances) {
+        auto& Instance{Entry.second};
+        StopWave(Instance);
+        if (auto* Component{Instance.mComponent.Get()}; Component != nullptr && Component->mRuntimeInstance == &Instance) {
+            Component->mRuntimeInstance = nullptr;
+        }
+        Instance.DisconnectCollision();
+    }
+}
+
+void FLuaScriptInstance::DisconnectCollision() {
+    if (auto* Owner{mOwner.Get()}; Owner != nullptr && mCollisionHandle != 0) {
+        Owner->GetOnComponentCollision().Remove(mCollisionHandle);
+    }
+    mCollisionHandle = {};
+}
+
+Engine::FLuaScriptInstance* FLuaRuntime::Start(Engine::ULuaScriptComponent& Component, const std::filesystem::path& Path) {
+    auto* Owner{Component.GetOwner()};
+    if (Owner == nullptr) {
+        return nullptr;
+    }
+
+    auto [Instance, Added]{mInstances.try_emplace(&Component)};
+    auto& Value{Instance->second};
+    if (!Added) {
+        return &Value;
+    }
+    Value.mPath = Path;
+    Value.mComponent = CoreUObject::MakeObjectRef(&Component);
+    Value.mOwner = CoreUObject::MakeObjectRef(Owner);
+
+    auto [Source, FirstUse]{mSources.try_emplace(Path)};
+    if (FirstUse) {
+        mPathTracker.Track(Path);
+        Source->second.mChunk = LoadChunk(Path);
+    }
+    ++Source->second.mUsers;
+    Value.mCollisionHandle = Owner->GetOnComponentCollision().Add([Target = &Value](Engine::AActor::EComponentCollision Kind, Engine::UPrimitiveComponent*, Engine::AActor* Other, Engine::UPrimitiveComponent*, const Engine::FHitResult* Hit) {
+        if (Target->mRunning) {
+            Target->mEvents.push_back({Kind, CoreUObject::MakeObjectRef(Other), Hit != nullptr ? *Hit : Engine::FHitResult{}});
+        }
+    });
+    FLuaExecution Execution{};
+    if (CreateExecution(Value, Source->second.mChunk, Execution)) {
+        Value.mExecution = std::move(Execution);
+        Value.mRunning = true;
+        Value.mRunning = Value.mExecution.Invoke(ELuaCallback::BeginPlay);
+        if (!Value.mRunning) {
+            StopWave(Value);
+        }
+    }
+    return &Value;
+}
+
+void FLuaRuntime::Tick(Engine::FLuaScriptInstance& Instance, float DeltaTime) {
+    if (!Instance.mRunning) {
+        return;
+    }
+
+    auto& Execution{Instance.mExecution};
+    auto Events{std::move(Instance.mEvents)};
+    Instance.mEvents.clear();
+    for (const auto& Event : Events) {
+        switch (Event.mKind) {
+        case Engine::AActor::EComponentCollision::BeginOverlap:
+            Instance.mRunning = Execution.Invoke(ELuaCallback::Overlap, FActorRef{Event.mOther});
+            break;
+        case Engine::AActor::EComponentCollision::EndOverlap:
+            Instance.mRunning = Execution.Invoke(ELuaCallback::EndOverlap, FActorRef{Event.mOther});
+            break;
+        case Engine::AActor::EComponentCollision::Hit:
+            Instance.mRunning = Execution.Invoke(ELuaCallback::Hit, FActorRef{Event.mOther}, Engine::FHitResult{Event.mHit});
+            break;
+        }
+        if (!Instance.mRunning) {
+            StopWave(Instance);
+            return;
+        }
+    }
+
+    Instance.mRunning = Execution.Invoke(ELuaCallback::Tick, DeltaTime) && Execution.AdvanceTasks(DeltaTime);
+    if (!Instance.mRunning) {
+        StopWave(Instance);
+    }
+}
+
+void FLuaRuntime::Stop(Engine::ULuaScriptComponent& Component, Engine::FLuaScriptInstance& Instance) {
+    Instance.DisconnectCollision();
+    Instance.mExecution.Invoke(ELuaCallback::EndPlay);
+    StopWave(Instance);
+
+    const auto Source{mSources.find(Instance.mPath)};
+    if (--Source->second.mUsers == 0) {
+        mPathTracker.Untrack(Source->first);
+        mSources.erase(Source);
+    }
+    mInstances.erase(&Component);
+}
+
+void FLuaRuntime::ReloadChangedScripts() {
+    for (const auto& Path : mPathTracker.TakeChanges()) {
+        if (const auto Source{mSources.find(Path)}; Source != mSources.end()) {
+            Reload(Source->first, Source->second);
+        }
+    }
+}
+
+void FLuaRuntime::SetFrameInput(const Core::FInput& Input) {
+    mFrameInput = Input;
+}
+
+void FLuaRuntime::ClearFrameInput() {
+    mFrameInput = {};
+}
+
+sol::protected_function FLuaRuntime::LoadChunk(const std::filesystem::path& Path) {
+    return mLuaVM.LoadChunk(Path, [&Path](const char* Stage, std::string_view Message) {
+        Report(Path, nullptr, Stage, Message);
+    });
+}
+
+bool FLuaRuntime::CreateExecution(const Engine::FLuaScriptInstance& Instance, const sol::protected_function& Chunk, FLuaExecution& Execution) {
+    const auto BindActor{[this, &Instance](sol::environment& Environment) {
+        Environment["Actor"] = FActorRef{Instance.mOwner};
+        // 스크립트를 실행하는 컴포넌트 자신입니다. Tick 그룹 변경 등에 사용합니다.
+        Environment["Script"] = FLuaComponentRef{Instance.mComponent.Get()};
+
+        auto Audio{sol::state_view{Environment.lua_state()}.create_table()};
+        Audio["PlayWave"] = [this, &Instance](const Core::FString& Path) {
+            const auto* Assets{mWorld.GetAssets()};
+            if (Assets == nullptr || !Instance.mRunning || Path.find('\0') != Core::FString::npos) {
+                return false;
+            }
+
+            Core::FString Error{};
+            const auto Relative{Core::FilePath::FromUtf8(Path)};
+            if (Relative.has_root_path() || _wcsicmp(Relative.extension().c_str(), L".wav") != 0) {
+                return false;
+            }
+            const auto File{Assets->ResolvePath(Relative, Error)};
+            std::error_code Code{};
+            if (!std::filesystem::is_regular_file(File, Code)) {
+                return false;
+            }
+            if (!PlaySoundW(File.c_str(), nullptr, SND_FILENAME | SND_ASYNC | SND_NODEFAULT)) {
+                return false;
+            }
+            WaveOwner = &Instance;
+            return true;
+        };
+        Audio["Stop"] = [&Instance]() { StopWave(Instance); };
+        Environment["Audio"] = Audio;
+    }};
+    const auto ReportError{[&Instance](const char* Stage, std::string_view Message) {
+        Report(Instance.mPath, Instance.mOwner.Get(), Stage, Message);
+    }};
+
+    return mLuaVM.CreateExecution(Chunk, BindActor, ReportError, Execution);
+}
+
+void FLuaRuntime::Reload(const std::filesystem::path& Path, FSource& Source) {
+    auto Chunk{LoadChunk(Path)};
+    if (!Chunk.valid()) {
+        return;
+    }
+
+    std::vector<std::pair<Engine::FLuaScriptInstance*, FLuaExecution>> Replacements{};
+    for (auto& Entry : mInstances) {
+        auto& Instance{Entry.second};
+        if (Instance.mPath != Path) {
+            continue;
+        }
+
+        FLuaExecution Replacement{};
+        if (!CreateExecution(Instance, Chunk, Replacement)) {
+            return;
+        }
+        Replacements.emplace_back(&Instance, std::move(Replacement));
+    }
+
+    Source.mChunk = std::move(Chunk);
+    for (auto& [Target, Replacement] : Replacements) {
+        auto& Instance{*Target};
+        auto& Execution{Instance.mExecution};
+        Execution.Invoke(ELuaCallback::EndPlay);
+        StopWave(Instance);
+        Execution = std::move(Replacement);
+        Instance.mRunning = true;
+        Instance.mRunning = Execution.Invoke(ELuaCallback::BeginPlay);
+        if (!Instance.mRunning) {
+            StopWave(Instance);
+        }
+    }
+}
+
+void FLuaRuntime::Report(const std::filesystem::path& Path, const Engine::AActor* Owner, const char* Event, std::string_view Message) {
+    auto Context{Core::FilePath::ToGenericUtf8(Path) + " [" + Event + "] "};
+    if (Owner != nullptr) {
+        Context += Owner->GetName() + ": ";
+    }
+    Context += Message;
+    Core::ErrorHandler::Report("Lua", Context, Core::ErrorHandler::EErrorLevel::Warning);
+}
