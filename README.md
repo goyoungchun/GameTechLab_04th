@@ -75,3 +75,7 @@
 
 * **주요 구현:** 피사계 심도(DoF)·자동 노출·렌즈 플레어를 적용한 사진 모드, PhysX 기반 물리 에셋·래그돌, 몬스터 트럭 주행 데모 구현.
 * **담당 부분:** 피사계 심도 셰이더와 렌더링 패스를 구현. PhysX 기반 `MonsterTruckPawn`의 주행 동작, 타이어 먼지 파티클과 타이어 자국 데칼을 구현하고, 데모 씬에 노면별 물리 머티리얼을 적용.
+
+- [Week14 - Macaw Engine](Week14/)
+  - **주요 구현** — Terrain 시스템 구현, HeightField, Geo-MipMapping, Recast, Detour, Teleport, Splat Rendering
+  - **담당 부분** — PhysX 지형 충돌과 홀 처리, 홀 타일 자동 LOD, 상동호수공원 데모 씬을 구성하고 오토바이 조작감을 조정.
