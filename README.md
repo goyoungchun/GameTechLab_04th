@@ -79,3 +79,8 @@
 ### [Week14 - Macaw Engine](Week14/)
 * **주요 구현:** Terrain 시스템 구현, HeightField, Geo-MipMapping, Recast, Detour, Teleport, Splat Rendering
 * **담당 부분:** PhysX 지형 충돌과 홀 처리, 홀 타일 자동 LOD, 상동호수공원 데모 씬을 구성하고 오토바이 조작감을 조정.
+
+### [Week15 - Kurisu Engine](./Week15)
+
+* **구현사항** - 증강 시스템을 추가한 4인협동 좀비 생존게임
+* **작성자** - [goyoungchun](https://github.com/goyoungchun)

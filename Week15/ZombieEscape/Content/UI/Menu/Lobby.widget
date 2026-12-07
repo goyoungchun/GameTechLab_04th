@@ -1,0 +1,939 @@
+{
+  "Version": 2,
+  "ParentClass": "ULobbyWidget",
+  "DesignSize": {
+    "X": 1920.0,
+    "Y": 1080.0
+  },
+  "Root": {
+    "Class": "UCanvasPanel",
+    "Properties": {
+      "WidgetName": "Root",
+      "Anchors": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Offsets": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "AlignmentX": 0.0,
+      "AlignmentY": 0.0,
+      "bAutoSize": false,
+      "ZOrder": 0,
+      "Visibility": 0,
+      "RenderOpacity": 1.0
+    },
+    "Children": [
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "Title",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 95,
+            "Z": 400,
+            "W": 90
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.0,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "LOBBY",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 62,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "PortText",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 215,
+            "Z": 400,
+            "W": 48
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.0,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "방 포트: 7777",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 28,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "Roster0",
+          "Anchors": {
+            "X": 0.02,
+            "Y": 0.455,
+            "Z": 0.36,
+            "W": 0.455
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0,
+            "W": 46
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "빈 자리",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 26,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "Roster1",
+          "Anchors": {
+            "X": 0.64,
+            "Y": 0.455,
+            "Z": 0.98,
+            "W": 0.455
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0,
+            "W": 46
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "빈 자리",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 26,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "Roster2",
+          "Anchors": {
+            "X": 0.02,
+            "Y": 0.925,
+            "Z": 0.36,
+            "W": 0.925
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0,
+            "W": 46
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "빈 자리",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 26,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "Roster3",
+          "Anchors": {
+            "X": 0.64,
+            "Y": 0.925,
+            "Z": 0.98,
+            "W": 0.925
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0,
+            "W": 46
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "빈 자리",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 26,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "CharacterButton0",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": -133,
+            "Y": 480,
+            "Z": 246,
+            "W": 56
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0.12,
+            "G": 0.12,
+            "B": 0.12,
+            "A": 0.9
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "CharacterButtonLabel0",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0,
+              "AlignmentY": 0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1,
+              "Text": "Nick",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 24,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "CharacterButton1",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 133,
+            "Y": 480,
+            "Z": 246,
+            "W": 56
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0.12,
+            "G": 0.12,
+            "B": 0.12,
+            "A": 0.9
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "CharacterButtonLabel1",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0,
+              "AlignmentY": 0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1,
+              "Text": "Coach",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 24,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "CharacterButton2",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": -133,
+            "Y": 548,
+            "Z": 246,
+            "W": 56
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0.12,
+            "G": 0.12,
+            "B": 0.12,
+            "A": 0.9
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "CharacterButtonLabel2",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0,
+              "AlignmentY": 0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1,
+              "Text": "Rochelle",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 24,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "CharacterButton3",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 133,
+            "Y": 548,
+            "Z": 246,
+            "W": 56
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0.12,
+            "G": 0.12,
+            "B": 0.12,
+            "A": 0.9
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "CharacterButtonLabel3",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0,
+              "AlignmentY": 0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1,
+              "Text": "Ellis",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 24,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UEditableTextBox",
+        "Properties": {
+          "WidgetName": "NameBox",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": -256,
+            "Y": 606,
+            "Z": 354,
+            "W": 62
+          },
+          "AlignmentX": 0.0,
+          "AlignmentY": 0.0,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1.0,
+          "Text": "",
+          "Placeholder": "접속 이름",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "MaxCharacters": 24,
+          "bDigitsOnly": false
+        }
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "SetNameButton",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 114,
+            "Y": 606,
+            "Z": 142,
+            "W": 62
+          },
+          "AlignmentX": 0.0,
+          "AlignmentY": 0.0,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1.0,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0.12,
+            "G": 0.12,
+            "B": 0.12,
+            "A": 0.9
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "SetNameButtonLabel",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0.0,
+              "AlignmentY": 0.0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1.0,
+              "Text": "이름 변경",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 30,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "ReadyButton",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 776,
+            "Z": 0,
+            "W": 0
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": true,
+          "ContentPaddingX": 15,
+          "ContentPaddingY": 8,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1.0,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "A": 0
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "ReadyButtonLabel",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0.0,
+              "AlignmentY": 0.0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1.0,
+              "Text": "준비",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 40,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "StartButton",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 862,
+            "Z": 0,
+            "W": 0
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": true,
+          "ContentPaddingX": 15,
+          "ContentPaddingY": 8,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1.0,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "A": 0
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "StartButtonLabel",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0.0,
+              "AlignmentY": 0.0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1.0,
+              "Text": "게임 시작",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 40,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UButton",
+        "Properties": {
+          "WidgetName": "LeaveButton",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 948,
+            "Z": 0,
+            "W": 0
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.5,
+          "bAutoSize": true,
+          "ContentPaddingX": 15,
+          "ContentPaddingY": 8,
+          "ZOrder": 0,
+          "Visibility": 0,
+          "RenderOpacity": 1.0,
+          "CornerRadius": 12,
+          "NormalColor": {
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "A": 0
+          },
+          "HoveredColor": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 0.96
+          },
+          "PressedColor": {
+            "R": 0.16,
+            "G": 0.16,
+            "B": 0.16,
+            "A": 1
+          }
+        },
+        "Children": [
+          {
+            "Class": "UTextBlock",
+            "Properties": {
+              "WidgetName": "LeaveButtonLabel",
+              "Anchors": {
+                "X": 0,
+                "Y": 0,
+                "Z": 1,
+                "W": 1
+              },
+              "Offsets": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0,
+                "W": 0
+              },
+              "AlignmentX": 0.0,
+              "AlignmentY": 0.0,
+              "bAutoSize": false,
+              "ZOrder": 0,
+              "Visibility": 3,
+              "RenderOpacity": 1.0,
+              "Text": "나가기",
+              "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+              "FontSize": 40,
+              "ColorAndOpacity": {
+                "R": 0.94,
+                "G": 0.96,
+                "B": 0.96,
+                "A": 1
+              },
+              "Justification": 1
+            }
+          }
+        ]
+      },
+      {
+        "Class": "UTextBlock",
+        "Properties": {
+          "WidgetName": "StatusText",
+          "Anchors": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": 0.5,
+            "W": 0
+          },
+          "Offsets": {
+            "X": 0,
+            "Y": 1010,
+            "Z": 980,
+            "W": 60
+          },
+          "AlignmentX": 0.5,
+          "AlignmentY": 0.0,
+          "bAutoSize": false,
+          "ZOrder": 0,
+          "Visibility": 3,
+          "RenderOpacity": 1.0,
+          "Text": "",
+          "FontPath": "Content/PowerUpSystem/Fonts/DoHyeon.json",
+          "FontSize": 25,
+          "ColorAndOpacity": {
+            "R": 0.94,
+            "G": 0.96,
+            "B": 0.96,
+            "A": 1
+          },
+          "Justification": 1
+        }
+      }
+    ]
+  }
+}
