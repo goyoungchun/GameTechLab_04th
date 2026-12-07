@@ -83,4 +83,3 @@
 ### [Week15 - Kurisu Engine](./Week15)
 
 * **구현사항** - 증강 시스템을 추가한 4인협동 좀비 생존게임
-* **작성자** - [goyoungchun](https://github.com/goyoungchun)
